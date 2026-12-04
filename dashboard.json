@@ -454,7 +454,7 @@
    "iv_pctl": null,
    "status": "open",
    "exit": null,
-   "notes": "Moneymotive888: '$ZBH 115 CALL 12/18 @ 0.60 / HIGH CONFIDENCE' (11:14 AM PT). Underlying 108.23, OTM 6.3%. Opt last 0.56 bid 0.20 ask 0.45 mid 0.325 (entry 0.60 is above current ask), spread 77% of mid (wide), vol 3 OI 227 (thin: vol<50). IV 27.8%. Strat D: 2d then 2u (took prior high 106.13, not low) | W: 2u then 2u (this week took prior high 110.77? no: high 111.20 > 110.77, low 103.16 > 101.82). Both TFs up-aligned with call bias. IV rank not computed. Earnings 2027-02-10 (after expiry)."
+   "notes": "Moneymotive888: '$ZBH 115 CALL 12/18 @ 0.60 / HIGH CONFIDENCE' (11:14 AM PT). Underlying 108.23, OTM 6.3%. Opt last 0.56 bid 0.20 ask 0.45 mid 0.325 (entry 0.60 is above current ask), spread 77% of mid (wide), vol 3 OI 227 (thin: vol<50). IV 27.8%. Strat D: 2d then 2u (took prior high 106.13, not low) | W: 2u then 2u (this week took prior high 110.77 with high 111.20; low 103.16 held above prior low 101.82). Both TFs up-aligned with call bias. IV rank not computed. Earnings 2027-02-10 (after expiry)."
   }
  ]
 }
