@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "updated_pt": "2026-12-07T10:27:00-08:00",
+ "updated_pt": "2026-12-07T11:12:00-08:00",
  "previous": {
   "date": "2026-12-04",
   "updated_pt": "11:20 AM PT",
@@ -213,6 +213,36 @@
    "status": "exited",
    "exit": 2.2,
    "notes": "Post text: 'BTO 10 META 655c 12/7 @ 1.30' (10:05 AM PT). Yahoo quotes about 10:07 AM PT: option last 1.75 (above the 1.30 entry), bid 1.69 / ask 1.78, mid 1.735. 0DTE, 0.5% OTM. Not thin: vol 34,453, OI 1,099, tight spread. A same-day 650c entry (0.94) was exited at 1.72 earlier; see that row. | STC 7 of 10 @ 2.20 at 10:08 AM PT (partial exit per post) | STC 2 @ 3.20 at 10:18 AM PT; 1 runner left per 10:19 post (exits so far: 7 @ 2.20, 2 @ 3.20)"
+  },
+  {
+   "time": "2:09 PM ET",
+   "time_pt": "11:09 AM PT",
+   "ticker": "IDT",
+   "side": "CALL",
+   "strike": 90,
+   "expiry": "12/18",
+   "entry": 0.2,
+   "source": "Moneymotive888",
+   "link": "https://discord.com/channels/1012124946413142126/1556214622120448101/1579575479671984291",
+   "underlying": 79.96,
+   "otm_pct": 12.6,
+   "opt_last": 0.15,
+   "bid": 0.0,
+   "ask": 0.35,
+   "spread_pct": 200,
+   "vol": 416,
+   "oi": 0,
+   "iv": 50.1,
+   "impl_move": "±5.20 (±6.5%) ATM 80 straddle to 12/18",
+   "daily": "2↑ (prior 3; took prior high 79.89; aligned with call)",
+   "weekly": "2↑ (prior 3; took prior-week high 79.89; aligned with call)",
+   "reversal_daily": "",
+   "reversal_weekly": "",
+   "iv_rank": 86,
+   "iv_pctl": 97,
+   "status": "open",
+   "exit": null,
+   "notes": "Post: '$IDT 90 CALL 12/18 @ 0.20 HIGH CONFIDENCE' (11:09 AM PT). Bid 0.00 / ask 0.35 (spread 200% of mid), OI 0 (thin), vol 416. IV rank 86 (rich). Earnings date not checked."
   }
  ]
 }
