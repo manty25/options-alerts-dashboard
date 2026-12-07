@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "updated_pt": "8:16 AM PT",
+ "updated_pt": "10:09 AM PT",
  "previous": {
   "date": "2026-12-04",
   "updated_pt": "11:20 AM PT",
@@ -185,6 +185,34 @@
    "status": "open",
    "exit": null,
    "notes": "Post text: '$CZR 29.5 CALL 12/11 @ 0.20 HIGH CONFIDENCE'. Message ID not captured, so the link goes to the channel. Yahoo's 12/11 chain has no 29.5 strike, so there's no quote data for this contract. Neighbouring strikes: 29C bid 0/ask 3.60, last 0.47, OI 1; 30C bid 0/ask 0.05, last 0.18, OI 2. Both are very thin, with unreliable IV. CZR's daily range today is tight (29.37-29.51). Next earnings are 2027-02-16, after expiry."
+  },
+  {
+   "time": "1:05 PM ET",
+   "time_pt": "10:05 AM PT",
+   "ticker": "META",
+   "side": "CALL",
+   "strike": 655,
+   "expiry": "12/7",
+   "entry": 1.3,
+   "source": "BCF (LTP #bcf)",
+   "link": "https://discord.com/channels/1244040902117167174/1484651542077505677/1579559479970758658",
+   "underlying": 651.95,
+   "otm_pct": 0.5,
+   "opt_last": 1.75,
+   "bid": 1.69,
+   "ask": 1.78,
+   "spread_pct": 5.2,
+   "vol": 34453,
+   "oi": 1099,
+   "iv": 22.5,
+   "impl_move": "\u00b15.97 (\u00b10.9%) ATM 652.5 straddle to 12/7 (0DTE)",
+   "daily": "2\u2191 (took out prior high 651.29, held above prior low 622.45; aligned with call)",
+   "weekly": "2\u2191 (took out prior-week high 655.75, held above prior-week low 621.8; aligned with call)",
+   "reversal_daily": "",
+   "reversal_weekly": "",
+   "status": "open",
+   "exit": null,
+   "notes": "Post text: 'BTO 10 META 655c 12/7 @ 1.30' (10:05 AM PT). Yahoo quotes about 10:07 AM PT: option last 1.75 (above the 1.30 entry), bid 1.69 / ask 1.78, mid 1.735. 0DTE, 0.5% OTM. Not thin: vol 34,453, OI 1,099, tight spread. A same-day 650c entry (0.94) was exited at 1.72 earlier; see that row."
   }
  ]
 }
