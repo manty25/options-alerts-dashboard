@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "updated_pt": "7:48 AM PT",
+ "updated_pt": "8:16 AM PT",
  "previous": {
   "date": "2026-12-04",
   "updated_pt": "11:20 AM PT",
@@ -157,6 +157,34 @@
    "status": "open",
    "exit": null,
    "notes": "Post text: '$SCSC 50 CALL 12/18 @ 0.35 HIGH CONFIDENCE'. Quotes from Yahoo around 7:47 AM PT. Bid 0.00 and ask 2.35 make the spread very wide; the last trade of 0.15 may be stale. Thin: OI 24, volume 1. Contract IV 91% is unreliable with a zero bid (the 45C IV is 61%). Implied move to 12/18 is about 15.8% (about 10.6% at 61% IV). Next earnings are 2027-02-04, after expiry."
+  },
+  {
+   "time": "11:12 AM ET",
+   "time_pt": "8:12 AM PT",
+   "ticker": "CZR",
+   "side": "CALL",
+   "strike": 29.5,
+   "expiry": "12/11",
+   "entry": 0.2,
+   "source": "Moneymotive888",
+   "link": "https://discord.com/channels/1012124946413142126/1556214622120448101",
+   "underlying": 29.49,
+   "otm_pct": 0.0,
+   "opt_last": null,
+   "bid": null,
+   "ask": null,
+   "spread_pct": null,
+   "vol": null,
+   "oi": null,
+   "iv": null,
+   "impl_move": null,
+   "daily": "2\u2191 (took out prior high 29.38; aligned with call)",
+   "weekly": "2\u2191 (took out prior-week high 29.50; aligned)",
+   "reversal_daily": "",
+   "reversal_weekly": "",
+   "status": "open",
+   "exit": null,
+   "notes": "Post text: '$CZR 29.5 CALL 12/11 @ 0.20 HIGH CONFIDENCE'. Message ID not captured, so the link goes to the channel. Yahoo's 12/11 chain has no 29.5 strike, so there's no quote data for this contract. Neighbouring strikes: 29C bid 0/ask 3.60, last 0.47, OI 1; 30C bid 0/ask 0.05, last 0.18, OI 2. Both are very thin, with unreliable IV. CZR's daily range today is tight (29.37-29.51). Next earnings are 2027-02-16, after expiry."
   }
  ]
 }
