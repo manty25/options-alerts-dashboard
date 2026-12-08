@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "updated_pt": "10:04 AM PT",
+ "updated_pt": "10:33 AM PT",
  "previous": {
   "date": "2026-12-07",
   "updated_pt": "2026-12-07T11:12:00-08:00",
@@ -237,6 +237,36 @@
    "status": "open",
    "exit": null,
    "notes": "Post text: '$DCBO 40 CALL 1/15 @ 1.00☢️ HIGH CONFIDENCE @everyone @here' (9:58 AM PT / 12:58 PM ET). Message ID not captured, so the link is the channel plus a fragment. Underlying 36.20 (Nasdaq last trade as of 1:02 PM ET / 10:02 AM PT), 40 strike 10.5% OTM. Yahoo's 2027-01-15 chain listed only the 22.5 call. Nasdaq's Jan 15, 2027 40C: last 1.00, bid 0.55 / ask 1.05, mid 0.80, spread 0.50 (62.5% of mid), volume 5, open interest blank. Thin: volume 5. Wide spread vs mid. Posted entry 1.00 matches the last and is below the 1.05 ask. Contract IV missing. Unusual Whales source IV 44% as of 2026-12-04, IV rank 14 / IV pctl 26 (52w IV range 21%–191%). Implied move to 1/15 missing: ATM 35C bid 0.45 / ask 4.40 and 35P bid 1.55 / ask 3.40, too wide for a usable straddle. Strat D: 2↓ → 2↑ (today high 36.28 took prior high 35.01; low 34.29 held above prior low 33.38), aligned with call. Strat W: 2↑ → 1 inside (this week high 36.28 did not take prior-week high 36.39; low 33.38 held above prior-week low 31.25), neutral vs call. Next earnings 2027-02-26, after expiry."
+  },
+  {
+   "time": "1:30 PM ET",
+   "time_pt": "10:30 AM PT",
+   "ticker": "ATNI",
+   "side": "CALL",
+   "strike": 30,
+   "expiry": "12/18",
+   "entry": 0.5,
+   "source": "Moneymotive888",
+   "link": "https://discord.com/channels/1012124946413142126/1556214622120448101/1579928077398704149",
+   "underlying": 28.74,
+   "otm_pct": 4.4,
+   "opt_last": 0.35,
+   "bid": 0.1,
+   "ask": 0.6,
+   "spread_pct": 143,
+   "vol": 4,
+   "oi": 60,
+   "iv": 55.1,
+   "impl_move": "±2.95 (±10.3%) ATM 30 straddle to 12/18; ATM put quote very wide (bid 0.30 / ask 4.90)",
+   "daily": "2↑ (prior 2↑; took out prior high 28.28; low 27.67 held above prior low 27.35; aligned with call)",
+   "weekly": "2↑ (prior 2↑; took out prior-week high 28.56; low 27.35 held above prior-week low 26.13; aligned with call)",
+   "reversal_daily": "",
+   "reversal_weekly": "",
+   "iv_rank": 68,
+   "iv_pctl": 98,
+   "status": "open",
+   "exit": null,
+   "notes": "Post text: '$ATNI 30 CALL 12/18 @ 0.50 HIGH CONFIDENCE @everyone @here' (10:30 AM PT / 1:30 PM ET). Yahoo quotes around 10:31 AM PT: underlying 28.74, 30 strike 4.4% OTM. Option last 0.35, bid 0.10 / ask 0.60, mid 0.35, spread 0.50 (143% of mid). Thin: volume 4, OI 60. Wide spread vs mid. Posted entry 0.50 is above the last 0.35 and between the bid and ask. Contract IV 55.1%. IV rank 68 / IV pctl 98 (52w IV range 20%–100%, source ~30d IV 74% as of 2026-12-08, live). Implied move ±2.95 (±10.3%) from the ATM 30 straddle to 12/18; the ATM 30 put quote is very wide (bid 0.30 / ask 4.90), so the straddle mid is not a tight quote. Strat D: 2↑ → 2↑ (today high 28.83 took prior high 28.28; low 27.67 held above prior low 27.35), aligned with call. Strat W: 2↑ → 2↑ (this week high 28.83 took prior-week high 28.56; low 27.35 held above prior-week low 26.13), aligned with call. Next earnings 2027-03-10, after expiry."
   }
  ]
 }
