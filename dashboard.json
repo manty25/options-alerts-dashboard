@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "updated_pt": "9:54 AM PT",
+ "updated_pt": "10:04 AM PT",
  "previous": {
   "date": "2026-12-07",
   "updated_pt": "2026-12-07T11:12:00-08:00",
@@ -207,6 +207,36 @@
    "status": "open",
    "exit": null,
    "notes": "Post text: '$INVA 20 CALL 1/15 @ 0.70 HIGH CONFIDENCE @everyone @here' (9:50 AM PT / 12:50 PM ET). Underlying 19.10, 20 strike 4.7% OTM. Yahoo's 2027-01-15 chain listed only the 22.5 call. Nasdaq's Jan 15, 2027 20C showed ask 1.75, with last, bid, volume and OI blank, so there is no two-sided quote and no mid or spread. Posted entry 0.70 is below that 1.75 ask. Contract IV missing. Source ~30d IV 126%, IV rank 100 / IV pctl 100 (live). Implied move to 1/15 missing (no usable ATM straddle). Strat D: 2↓ → 1 inside. Strat W: 3 → 1 inside. Neither timeframe is a bullish 2↑. Next earnings 2027-02-24, after expiry."
+  },
+  {
+   "time": "12:58 PM ET",
+   "time_pt": "9:58 AM PT",
+   "ticker": "DCBO",
+   "side": "CALL",
+   "strike": 40,
+   "expiry": "1/15",
+   "entry": 1.0,
+   "source": "Moneymotive888",
+   "link": "https://discord.com/channels/1012124946413142126/1556214622120448101#dcbo-40c-0958PT",
+   "underlying": 36.2,
+   "otm_pct": 10.5,
+   "opt_last": 1.0,
+   "bid": 0.55,
+   "ask": 1.05,
+   "spread_pct": 62.5,
+   "vol": 5,
+   "oi": null,
+   "iv": null,
+   "impl_move": null,
+   "daily": "2↑ (prior 2↓; took out prior high 35.01; aligned with call)",
+   "weekly": "1 inside (prior 2↑; this week high 36.28 did not take prior-week high 36.39; low 33.38 held above prior-week low 31.25; neutral vs call)",
+   "reversal_daily": "",
+   "reversal_weekly": "",
+   "iv_rank": 14,
+   "iv_pctl": 26,
+   "status": "open",
+   "exit": null,
+   "notes": "Post text: '$DCBO 40 CALL 1/15 @ 1.00☢️ HIGH CONFIDENCE @everyone @here' (9:58 AM PT / 12:58 PM ET). Message ID not captured, so the link is the channel plus a fragment. Underlying 36.20 (Nasdaq last trade as of 1:02 PM ET / 10:02 AM PT), 40 strike 10.5% OTM. Yahoo's 2027-01-15 chain listed only the 22.5 call. Nasdaq's Jan 15, 2027 40C: last 1.00, bid 0.55 / ask 1.05, mid 0.80, spread 0.50 (62.5% of mid), volume 5, open interest blank. Thin: volume 5. Wide spread vs mid. Posted entry 1.00 matches the last and is below the 1.05 ask. Contract IV missing. Unusual Whales source IV 44% as of 2026-12-04, IV rank 14 / IV pctl 26 (52w IV range 21%–191%). Implied move to 1/15 missing: ATM 35C bid 0.45 / ask 4.40 and 35P bid 1.55 / ask 3.40, too wide for a usable straddle. Strat D: 2↓ → 2↑ (today high 36.28 took prior high 35.01; low 34.29 held above prior low 33.38), aligned with call. Strat W: 2↑ → 1 inside (this week high 36.28 did not take prior-week high 36.39; low 33.38 held above prior-week low 31.25), neutral vs call. Next earnings 2027-02-26, after expiry."
   }
  ]
 }
