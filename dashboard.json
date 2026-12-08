@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "updated_pt": "7:53 AM PT",
+ "updated_pt": "9:54 AM PT",
  "previous": {
   "date": "2026-12-07",
   "updated_pt": "2026-12-07T11:12:00-08:00",
@@ -177,6 +177,36 @@
    "status": "open",
    "exit": null,
    "notes": "Post text: 'BTO 15 META 700c 12/9 @ .75 @everyone' (6:58 AM PT / 9:58 AM ET). Message ID not captured, so the link is the channel plus a fragment. Yahoo quotes around 7:51 AM PT: underlying 658.83, OTM 6.2%. Option last 0.45, bid 0.43 / ask 0.47, mid 0.45, spread 9% of mid. Posted entry 0.75 is above the current ask 0.47. Not thin: vol 9,528, OI 1,731. Contract IV 48.7%. ATM 660 straddle implies ±17.62 (±2.7%) to 12/9. Strat D: prior 2↑ then 2↑ (today high 669.30 took prior high 659.18; low 655.20 held above prior low 637.32). Strat W: prior 2↑ then 2↑ (this week high 669.30 took prior-week high 655.75; low 637.32 held above prior-week low 621.80). Both TFs bullish-aligned with call bias. IV rank 58 | IV pctl 75. Next earnings 2027-01-27, after expiry."
+  },
+  {
+   "time": "12:50 PM ET",
+   "time_pt": "9:50 AM PT",
+   "ticker": "INVA",
+   "side": "CALL",
+   "strike": 20,
+   "expiry": "1/15",
+   "entry": 0.7,
+   "source": "Moneymotive888",
+   "link": "https://discord.com/channels/1012124946413142126/1556214622120448101/1579918149023957193",
+   "underlying": 19.1,
+   "otm_pct": 4.7,
+   "opt_last": null,
+   "bid": null,
+   "ask": 1.75,
+   "spread_pct": null,
+   "vol": null,
+   "oi": null,
+   "iv": null,
+   "impl_move": null,
+   "daily": "1 inside (prior 2↓; today high 19.14 did not take prior high 19.17; low 18.65 held above prior low 18.56; neutral vs call)",
+   "weekly": "1 inside (prior 3; this week high 19.17 did not take prior-week high 19.46; low 18.56 held above prior-week low 18.31; neutral vs call)",
+   "reversal_daily": "",
+   "reversal_weekly": "",
+   "iv_rank": 100,
+   "iv_pctl": 100,
+   "status": "open",
+   "exit": null,
+   "notes": "Post text: '$INVA 20 CALL 1/15 @ 0.70 HIGH CONFIDENCE @everyone @here' (9:50 AM PT / 12:50 PM ET). Underlying 19.10, 20 strike 4.7% OTM. Yahoo's 2027-01-15 chain listed only the 22.5 call. Nasdaq's Jan 15, 2027 20C showed ask 1.75, with last, bid, volume and OI blank, so there is no two-sided quote and no mid or spread. Posted entry 0.70 is below that 1.75 ask. Contract IV missing. Source ~30d IV 126%, IV rank 100 / IV pctl 100 (live). Implied move to 1/15 missing (no usable ATM straddle). Strat D: 2↓ → 1 inside. Strat W: 3 → 1 inside. Neither timeframe is a bullish 2↑. Next earnings 2027-02-24, after expiry."
   }
  ]
 }
