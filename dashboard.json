@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "updated_pt": "9:41 AM PT",
+ "updated_pt": "10:02 AM PT",
  "previous": {
   "date": "2026-12-08",
   "updated_pt": "10:33 AM PT",
@@ -187,6 +187,36 @@
    "status": "open",
    "exit": null,
    "notes": "Post text: '$VGNT 50 CALL 12/18 @ 0.15 HIGH CONFIDENCE @everyone @here' (9:37 AM PT / 12:37 PM ET), Moneymotive888 in #alerts. Yahoo quotes around 9:40 AM PT: underlying 44.63, strike 50 is 12.0% OTM. Option last 0.25, last trade 2026-12-09 12:13 PM ET. Bid 0.00 / ask 0.25, mid 0.125, spread 0.25 (200% of mid) — zero bid, wide spread. Thin: volume 1, OI 51. Contract IV 57.1% with a zero bid, so treat as uncertain. Source ~30d IV 53% as of 2026-12-09 (live); IV rank 59 / IV pctl 75 (52w IV range 21%–75%). Posted entry 0.15 is below the option last 0.25 and below the ask 0.25. ATM 45 straddle mids: call bid 0.75/ask 1.75 (mid 1.25), put bid 0.80/ask 3.60 (mid 2.20; put last trade 2026-12-02) => ±3.45 (±7.7%), not a tight live mid. Strat D: 2↓ → 2↑ (today high 44.72 took prior high 44.03; low 43.42 held above prior low 43.09), aligned with call. Strat W: 3 → 1 inside (this week high 44.91 did not take prior-week high 46.18; low 43.09 held above prior-week low 41.67), neutral. Next earnings 2027-03-11, after expiry."
+  },
+  {
+   "time": "12:56 PM ET",
+   "time_pt": "9:56 AM PT",
+   "ticker": "GRMN",
+   "side": "CALL",
+   "strike": 310,
+   "expiry": "12/18",
+   "entry": 0.65,
+   "source": "Moneymotive888",
+   "link": "https://discord.com/channels/1012124946413142126/1556214622120448101/1580281951858729113",
+   "underlying": 289.06,
+   "otm_pct": 7.2,
+   "opt_last": 0.55,
+   "bid": 0.15,
+   "ask": 0.95,
+   "spread_pct": 145,
+   "vol": 62,
+   "oi": 420,
+   "iv": 34.9,
+   "impl_move": "±11.75 (±4.1%) ATM 290 straddle to 12/18, from mids; wide bid/ask on both legs",
+   "daily": "2↑ (prior 1 inside; took out prior high 289.58; low 286.28 held above prior low 284.75; aligned with call)",
+   "weekly": "2↓ (prior 2↑; took out prior-week low 285.00; high 296.36 did not take prior-week high 297.50; not aligned with call)",
+   "reversal_daily": "",
+   "reversal_weekly": "",
+   "iv_rank": 37,
+   "iv_pctl": 54,
+   "status": "open",
+   "exit": null,
+   "notes": "Post text: '$GRMN 310 CALL 12/18 @ 0.65 HIGH CONFIDENCE @everyone @here' (9:56 AM PT / 12:56 PM ET), Moneymotive888 in #alerts. Yahoo quotes around 10:02 AM PT: underlying 289.06, strike 310 is 7.2% OTM. Option last 0.55, last trade 2026-12-07 3:59 PM ET (12:59 PM PT), so the last is not from today. Bid 0.15 / ask 0.95, mid 0.55, spread 0.80 (145% of mid) — wide spread vs mid. Not thin by the OI<100 or volume<50 flags: volume 62, OI 420. Contract IV 34.9%. Source ~30d IV 31% as of 2026-12-09 (live); IV rank 37 / IV pctl 54 (52w IV range 18%–54%). Posted entry 0.65 is above the option last/mid 0.55 and between the bid and ask. ATM 290 straddle mids: call bid 4.30/ask 6.30 (mid 5.30; call last trade 2026-12-08), put bid 5.20/ask 7.70 (mid 6.45; put last trade 2026-12-04) => ±11.75 (±4.1%), not a tight live mid. Strat D: 1 inside → 2↑ (today high 290.89 took prior high 289.58; low 286.28 held above prior low 284.75), aligned with call. Strat W: 2↑ → 2↓ (this week low 283.49 took prior-week low 285.00; this week high 296.36 did not take prior-week high 297.50), not aligned with call. Next earnings 2027-02-17, after expiry."
   }
  ]
 }
