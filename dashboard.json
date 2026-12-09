@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "updated_pt": "10:02 AM PT",
+ "updated_pt": "11:02 AM PT",
  "previous": {
   "date": "2026-12-08",
   "updated_pt": "10:33 AM PT",
@@ -217,6 +217,36 @@
    "status": "open",
    "exit": null,
    "notes": "Post text: '$GRMN 310 CALL 12/18 @ 0.65 HIGH CONFIDENCE @everyone @here' (9:56 AM PT / 12:56 PM ET), Moneymotive888 in #alerts. Yahoo quotes around 10:02 AM PT: underlying 289.06, strike 310 is 7.2% OTM. Option last 0.55, last trade 2026-12-07 3:59 PM ET (12:59 PM PT), so the last is not from today. Bid 0.15 / ask 0.95, mid 0.55, spread 0.80 (145% of mid) — wide spread vs mid. Not thin by the OI<100 or volume<50 flags: volume 62, OI 420. Contract IV 34.9%. Source ~30d IV 31% as of 2026-12-09 (live); IV rank 37 / IV pctl 54 (52w IV range 18%–54%). Posted entry 0.65 is above the option last/mid 0.55 and between the bid and ask. ATM 290 straddle mids: call bid 4.30/ask 6.30 (mid 5.30; call last trade 2026-12-08), put bid 5.20/ask 7.70 (mid 6.45; put last trade 2026-12-04) => ±11.75 (±4.1%), not a tight live mid. Strat D: 1 inside → 2↑ (today high 290.89 took prior high 289.58; low 286.28 held above prior low 284.75), aligned with call. Strat W: 2↑ → 2↓ (this week low 283.49 took prior-week low 285.00; this week high 296.36 did not take prior-week high 297.50), not aligned with call. Next earnings 2027-02-17, after expiry."
+  },
+  {
+   "time": "1:57 PM ET",
+   "time_pt": "10:57 AM PT",
+   "ticker": "USLM",
+   "side": "CALL",
+   "strike": 125,
+   "expiry": "12/18",
+   "entry": 0.75,
+   "source": "Moneymotive888",
+   "link": "https://discord.com/channels/1012124946413142126/1556214622120448101/1580297292282466318",
+   "underlying": 116.85,
+   "otm_pct": 7.0,
+   "opt_last": 0.8,
+   "bid": 0.0,
+   "ask": 1.0,
+   "spread_pct": 200,
+   "vol": 1,
+   "oi": 2,
+   "iv": 46.9,
+   "impl_move": "±7.53 (±6.4%) ATM 115 straddle to 12/18, from mids; wide bid/ask on both legs",
+   "daily": "2↑ (prior 2↓; took out prior high 115.12; low 113.15 held above prior low 111.14; aligned with call)",
+   "weekly": "2↑ (prior 2↑; took out prior-week high 115.69; low 111.14 held above prior-week low 104.05; aligned with call)",
+   "reversal_daily": "",
+   "reversal_weekly": "",
+   "iv_rank": 81,
+   "iv_pctl": 98,
+   "status": "open",
+   "exit": null,
+   "notes": "Post text: '$USLM 125 CALL 12/18 @ 0.75 HIGH CONFIDENCE @everyone @here' (10:57 AM PT / 1:57 PM ET), Moneymotive888 in #alerts. Yahoo quotes around 11:02 AM PT: underlying 116.85, strike 125 is 7.0% OTM. Option last 0.80, last trade 2026-11-02 9:30 AM ET (6:30 AM PT), so the last is not from today. Bid 0.00 / ask 1.00, mid 0.50, spread 1.00 (200% of mid) — zero bid and wide spread vs mid. Thin: volume 1, OI 2 (OI<100 and volume<50). Contract IV 46.9%. Source ~30d IV 47.3% as of 2026-12-09 (live); IV rank 81 / IV pctl 98 (52w IV range 29.5%–51.6%). Posted entry 0.75 is between the bid 0.00 and ask 1.00, and slightly below the stale option last 0.80. ATM 115 straddle mids: call bid 1.55/ask 6.00 (mid 3.78; call last trade 2026-11-23), put bid 1.50/ask 6.00 (mid 3.75; put last trade 2026-11-05) => ±7.53 (±6.4%), not a tight live mid. Strat D: 2↓ → 2↑ (today high 117.60 took prior high 115.12; low 113.15 held above prior low 111.14), aligned with call. Strat W: 2↑ → 2↑ (this week high 117.60 took prior-week high 115.69; this week low 111.14 held above prior-week low 104.05), aligned with call. Next earnings 2027-02-03, after expiry."
   }
  ]
 }
