@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "updated_pt": "6:34 AM PT",
+ "updated_pt": "9:41 AM PT",
  "previous": {
   "date": "2026-12-08",
   "updated_pt": "10:33 AM PT",
@@ -157,6 +157,36 @@
    "status": "open",
    "exit": null,
    "notes": "Post text: 'BTO 20 SMCI 24c 12/11 @ 0.50' (6:31 AM PT / 9:31 AM ET), BCF in Learn Trade Profit #bcf. A same-minute follow-up at 6:31 AM PT was only '@everyone' and is not a separate call. Yahoo quotes around 6:34 AM PT: underlying 23.42, strike 24 is 2.5% OTM. Option last 0.31 is the prior-session last trade (2026-12-08 3:59 PM ET). Bid 0 / ask 0, so live bid-ask and spread are missing. Volume 3,796 and OI 2,097 (not thin by the OI<100 or volume<50 flags), but those counts and the last price are from the prior session while bid/ask are 0. Posted entry 0.50 is above the prior-session last 0.31. Contract IV from Yahoo was unstable across reads (about 12.5%, then 6.3%) with bid/ask 0, so contract IV is treated as missing. Source ~30d IV 84.1% as of 2026-12-07 (UW); IV rank 56 / IV pctl 65 (52w IV range 55%–107%). Implied move ±2.07 (±8.8%) from the ATM 23.5 straddle to 12/11 using prior-session last prices (call 0.44 + put 1.63); bid/ask 0 on both legs, so this is not a live mid. Strat D: 2↓ → 2↑ (today high 23.50 took prior high 23.29; low 22.61 held above prior low 20.76), aligned with call. Strat W: 2↑ → 2↓ (this week low 20.76 took prior-week low 23.49; this week high 23.59 did not take prior-week high 26.74), not aligned with call."
+  },
+  {
+   "time": "12:37 PM ET",
+   "time_pt": "9:37 AM PT",
+   "ticker": "VGNT",
+   "side": "CALL",
+   "strike": 50,
+   "expiry": "12/18",
+   "entry": 0.15,
+   "source": "Moneymotive888",
+   "link": "https://discord.com/channels/1012124946413142126/1556214622120448101/1580277339680538769",
+   "underlying": 44.63,
+   "otm_pct": 12.0,
+   "opt_last": 0.25,
+   "bid": 0.0,
+   "ask": 0.25,
+   "spread_pct": 200,
+   "vol": 1,
+   "oi": 51,
+   "iv": 57.1,
+   "impl_move": "±3.45 (±7.7%) ATM 45 straddle to 12/18, from mids; put leg last trade 2026-12-02 and wide put bid/ask",
+   "daily": "2↑ (prior 2↓; took out prior high 44.03; low 43.42 held above prior low 43.09; aligned with call)",
+   "weekly": "1 inside (prior 3; this week high 44.91 did not take prior-week high 46.18; low 43.09 held above prior-week low 41.67; neutral)",
+   "reversal_daily": "",
+   "reversal_weekly": "",
+   "iv_rank": 59,
+   "iv_pctl": 75,
+   "status": "open",
+   "exit": null,
+   "notes": "Post text: '$VGNT 50 CALL 12/18 @ 0.15 HIGH CONFIDENCE @everyone @here' (9:37 AM PT / 12:37 PM ET), Moneymotive888 in #alerts. Yahoo quotes around 9:40 AM PT: underlying 44.63, strike 50 is 12.0% OTM. Option last 0.25, last trade 2026-12-09 12:13 PM ET. Bid 0.00 / ask 0.25, mid 0.125, spread 0.25 (200% of mid) — zero bid, wide spread. Thin: volume 1, OI 51. Contract IV 57.1% with a zero bid, so treat as uncertain. Source ~30d IV 53% as of 2026-12-09 (live); IV rank 59 / IV pctl 75 (52w IV range 21%–75%). Posted entry 0.15 is below the option last 0.25 and below the ask 0.25. ATM 45 straddle mids: call bid 0.75/ask 1.75 (mid 1.25), put bid 0.80/ask 3.60 (mid 2.20; put last trade 2026-12-02) => ±3.45 (±7.7%), not a tight live mid. Strat D: 2↓ → 2↑ (today high 44.72 took prior high 44.03; low 43.42 held above prior low 43.09), aligned with call. Strat W: 3 → 1 inside (this week high 44.91 did not take prior-week high 46.18; low 43.09 held above prior-week low 41.67), neutral. Next earnings 2027-03-11, after expiry."
   }
  ]
 }
