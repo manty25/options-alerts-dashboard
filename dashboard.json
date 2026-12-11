@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "updated_pt": "8:38 AM PT",
+ "updated_pt": "8:56 AM PT",
  "previous": {
   "date": "2026-12-10",
   "updated_pt": "8:38 AM PT",
@@ -65,6 +65,34 @@
    "status": "open",
    "exit": null,
    "notes": "Post: '$ARQT 32.5 CALL 12/18 @ 0.65 HIGH CONFIDENCE' (8:35 AM PT / 11:35 AM ET), Moneymotive888. Yahoo around 8:38 AM PT: underlying 31.60, strike 32.5 is 2.8% OTM. Option last 0.55 (last trade 10:54 AM ET today), bid 0.50 / ask 0.80, mid 0.65, spread 46% of mid. Thin: vol 2 (OI 141). Contract IV 54.9%. Posted entry 0.65 equals the mid. Earnings 2027-02-24, after expiry."
+  },
+  {
+   "time": "11:51 AM ET",
+   "time_pt": "8:51 AM PT",
+   "ticker": "LMAT",
+   "side": "CALL",
+   "strike": 80,
+   "expiry": "12/18",
+   "entry": 0.3,
+   "source": "Moneymotive888",
+   "link": "https://discord.com/channels/1012124946413142126/1556214622120448101/1580990379682172980",
+   "underlying": 74.55,
+   "otm_pct": 7.3,
+   "opt_last": 1.45,
+   "bid": 0.0,
+   "ask": 4.9,
+   "spread_pct": 200,
+   "vol": 21,
+   "oi": 18,
+   "iv": 102.6,
+   "impl_move": "±10.59 (±14.2%) from contract IV 102.6% to 12/18",
+   "daily": "2↑ (prior 2↓; today high 74.96 took prior high 72.25, low 70.58 > prior low 70.36; prior high taken out, lines up with call bias)",
+   "weekly": "2↓ (prior 2↓; this week high 74.96 < prior-week high 76.31, low 70.36 took prior-week low 71.53; prior-week low taken out, does not line up with call bias)",
+   "reversal_daily": "",
+   "reversal_weekly": "",
+   "status": "open",
+   "exit": null,
+   "notes": "Post: '$LMAT 80 CALL 12/18 @ 0.30 HIGH CONFIDENCE' (8:51 AM PT / 11:51 AM ET), Moneymotive888. Yahoo around 8:56 AM PT: underlying 74.55, strike 80 is 7.3% OTM. Option last 1.45 (last trade 2026-11-24, stale), bid 0.00 / ask 4.90, mid 2.45, spread 200% of mid. Thin: vol 21, OI 18. Contract IV 102.6%. Posted entry 0.30 is below the stale last 1.45 and inside the bid/ask. Zero bid. Earnings 2027-02-24, after expiry."
   }
  ]
 }
