@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "updated_pt": "8:56 AM PT",
+ "updated_pt": "9:05 AM PT",
  "previous": {
   "date": "2026-12-10",
   "updated_pt": "8:38 AM PT",
@@ -93,6 +93,36 @@
    "status": "open",
    "exit": null,
    "notes": "Post: '$LMAT 80 CALL 12/18 @ 0.30 HIGH CONFIDENCE' (8:51 AM PT / 11:51 AM ET), Moneymotive888. Yahoo around 8:56 AM PT: underlying 74.55, strike 80 is 7.3% OTM. Option last 1.45 (last trade 2026-11-24, stale), bid 0.00 / ask 4.90, mid 2.45, spread 200% of mid. Thin: vol 21, OI 18. Contract IV 102.6%. Posted entry 0.30 is below the stale last 1.45 and inside the bid/ask. Zero bid. Earnings 2027-02-24, after expiry."
+  },
+  {
+   "time": "12:00 PM ET",
+   "time_pt": "9:00 AM PT",
+   "ticker": "CMPR",
+   "side": "CALL",
+   "strike": 55,
+   "expiry": "12/18",
+   "entry": 0.95,
+   "source": "Moneymotive888",
+   "link": "https://discord.com/channels/1012124946413142126/1556214622120448101/1580992782560923761",
+   "underlying": 51.88,
+   "otm_pct": 6.0,
+   "opt_last": 1.3,
+   "bid": 0.35,
+   "ask": 1.3,
+   "spread_pct": 115,
+   "vol": 1,
+   "oi": null,
+   "iv": null,
+   "impl_move": "missing (CMPR 55C 12/18 contract IV unavailable)",
+   "daily": "2↓ (prior 2↓; today high 52.62 < prior high 54.51, low 48.00 took prior low 50.17; prior low taken out, does not line up with call bias)",
+   "weekly": "2↓ (prior 1; this week high 57.71 < prior-week high 58.57, low 48.00 took prior-week low 52.91; prior-week low taken out, does not line up with call bias)",
+   "reversal_daily": "",
+   "reversal_weekly": "",
+   "iv_rank": 67,
+   "iv_pctl": 80,
+   "status": "open",
+   "exit": null,
+   "notes": "Post: '$CMPR 55 CALL 12/18 @ 0.95 HIGH CONFIDENCE' (9:00 AM PT / 12:00 PM ET), Moneymotive888. Underlying 51.88 (Nasdaq last, as of 12:02 PM ET), strike 55 is 6.0% OTM. Yahoo returned chain for 12/18 did not include the 55 call (Yahoo options API also returned 401; cookie/crumb retry did not return a crumb). Nasdaq chain: option last 1.30, bid 0.35 / ask 1.30, mid 0.825, spread 115% of mid. Thin: vol 1; OI not shown (--). Contract IV missing. IV rank 67 / pctl 80 (52w IV range 31%-71%, source ~30d IV 58%, not contract IV). Posted entry 0.95 is between bid 0.35 and ask 1.30, above mid 0.825. Earnings 2027-02-03, after expiry."
   }
  ]
 }
