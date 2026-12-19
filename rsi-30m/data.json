@@ -65,7 +65,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=NUE&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=NUE",
       "direction": "long75",
       "rsi": 83.67,
       "prev_rsi": 80.81,
@@ -91,7 +91,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=SMCI&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=SMCI",
       "direction": "long75",
       "rsi": 80.31,
       "prev_rsi": 79.31,
@@ -121,7 +121,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=RJF&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=RJF",
       "direction": "long75",
       "rsi": 75.0,
       "prev_rsi": 74.26,
@@ -150,7 +150,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=XYL&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=XYL",
       "direction": "long75",
       "rsi": 75.33,
       "prev_rsi": 73.64,
@@ -179,7 +179,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=URI&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=URI",
       "direction": "long75",
       "rsi": 75.57,
       "prev_rsi": 74.79,
@@ -208,7 +208,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TDY&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TDY",
       "direction": "long75",
       "rsi": 77.84,
       "prev_rsi": 73.76,
@@ -237,7 +237,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=SYY&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=SYY",
       "direction": "long75",
       "rsi": 75.24,
       "prev_rsi": 74.53,
@@ -266,7 +266,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=PLD&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=PLD",
       "direction": "long75",
       "rsi": 75.45,
       "prev_rsi": 74.06,
@@ -295,7 +295,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=OXY&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=OXY",
       "direction": "long75",
       "rsi": 75.6,
       "prev_rsi": 74.97,
@@ -325,7 +325,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=HON&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=HON",
       "direction": "long75",
       "rsi": 76.82,
       "prev_rsi": 73.63,
@@ -354,7 +354,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=EMR&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=EMR",
       "direction": "long75",
       "rsi": 76.59,
       "prev_rsi": 74.63,
@@ -383,7 +383,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ECL&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ECL",
       "direction": "long75",
       "rsi": 75.09,
       "prev_rsi": 74.87,
@@ -413,7 +413,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=COST&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=COST",
       "direction": "long75",
       "rsi": 76.59,
       "prev_rsi": 74.79,
@@ -442,7 +442,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CASY&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CASY",
       "direction": "long75",
       "rsi": 75.25,
       "prev_rsi": 74.54,
@@ -472,7 +472,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=BKNG&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=BKNG",
       "direction": "long75",
       "rsi": 75.06,
       "prev_rsi": 73.33,
@@ -501,7 +501,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=USB&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=USB",
       "direction": "long75",
       "rsi": 75.85,
       "prev_rsi": 74.72,
@@ -530,7 +530,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ULTA&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ULTA",
       "direction": "long75",
       "rsi": 75.98,
       "prev_rsi": 72.2,
@@ -559,7 +559,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=UHS&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=UHS",
       "direction": "long75",
       "rsi": 78.11,
       "prev_rsi": 73.7,
@@ -588,7 +588,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TFC&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TFC",
       "direction": "long75",
       "rsi": 75.09,
       "prev_rsi": 74.79,
@@ -617,7 +617,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=SYF&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=SYF",
       "direction": "long75",
       "rsi": 76.48,
       "prev_rsi": 74.62,
@@ -646,7 +646,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=SNA&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=SNA",
       "direction": "long75",
       "rsi": 77.51,
       "prev_rsi": 74.78,
@@ -675,7 +675,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ROL&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ROL",
       "direction": "long75",
       "rsi": 76.04,
       "prev_rsi": 72.73,
@@ -704,7 +704,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=RMD&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=RMD",
       "direction": "long75",
       "rsi": 76.28,
       "prev_rsi": 73.81,
@@ -734,7 +734,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=PEP&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=PEP",
       "direction": "long75",
       "rsi": 79.03,
       "prev_rsi": 74.8,
@@ -763,7 +763,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=HIG&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=HIG",
       "direction": "long75",
       "rsi": 75.31,
       "prev_rsi": 72.11,
@@ -792,7 +792,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=GWW&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=GWW",
       "direction": "long75",
       "rsi": 76.56,
       "prev_rsi": 71.21,
@@ -821,7 +821,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=FITB&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=FITB",
       "direction": "long75",
       "rsi": 75.23,
       "prev_rsi": 73.3,
@@ -851,7 +851,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=DXCM&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=DXCM",
       "direction": "long75",
       "rsi": 75.15,
       "prev_rsi": 73.28,
@@ -880,7 +880,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=DVN&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=DVN",
       "direction": "long75",
       "rsi": 76.37,
       "prev_rsi": 74.8,
@@ -909,7 +909,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=DOC&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=DOC",
       "direction": "long75",
       "rsi": 75.81,
       "prev_rsi": 74.67,
@@ -938,7 +938,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=DG&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=DG",
       "direction": "long75",
       "rsi": 75.39,
       "prev_rsi": 73.51,
@@ -967,7 +967,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=DD&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=DD",
       "direction": "long75",
       "rsi": 75.58,
       "prev_rsi": 72.75,
@@ -996,7 +996,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CVX&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CVX",
       "direction": "long75",
       "rsi": 75.9,
       "prev_rsi": 74.54,
@@ -1025,7 +1025,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CNC&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CNC",
       "direction": "long75",
       "rsi": 76.78,
       "prev_rsi": 73.78,
@@ -1055,7 +1055,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CMCSA&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CMCSA",
       "direction": "long75",
       "rsi": 76.11,
       "prev_rsi": 72.75,
@@ -1084,7 +1084,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CB&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CB",
       "direction": "long75",
       "rsi": 76.57,
       "prev_rsi": 74.32,
@@ -1113,7 +1113,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=AMP&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=AMP",
       "direction": "long75",
       "rsi": 75.55,
       "prev_rsi": 72.37,
@@ -1143,7 +1143,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ADP&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ADP",
       "direction": "long75",
       "rsi": 75.19,
       "prev_rsi": 72.76,
@@ -1172,7 +1172,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=XOM&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=XOM",
       "direction": "long75",
       "rsi": 77.19,
       "prev_rsi": 73.9,
@@ -1201,7 +1201,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=WMB&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=WMB",
       "direction": "long75",
       "rsi": 76.3,
       "prev_rsi": 74.1,
@@ -1230,7 +1230,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=VLTO&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=VLTO",
       "direction": "long75",
       "rsi": 76.06,
       "prev_rsi": 71.68,
@@ -1259,7 +1259,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=VEEV&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=VEEV",
       "direction": "long75",
       "rsi": 75.98,
       "prev_rsi": 71.87,
@@ -1288,7 +1288,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TRGP&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TRGP",
       "direction": "long75",
       "rsi": 75.15,
       "prev_rsi": 73.17,
@@ -1317,7 +1317,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TGT&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TGT",
       "direction": "long75",
       "rsi": 75.63,
       "prev_rsi": 72.3,
@@ -1346,7 +1346,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=SPGI&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=SPGI",
       "direction": "long75",
       "rsi": 75.57,
       "prev_rsi": 73.14,
@@ -1375,7 +1375,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=SCHW&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=SCHW",
       "direction": "long75",
       "rsi": 75.96,
       "prev_rsi": 74.01,
@@ -1404,7 +1404,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=SBAC&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=SBAC",
       "direction": "long75",
       "rsi": 75.03,
       "prev_rsi": 73.72,
@@ -1433,7 +1433,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=PNC&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=PNC",
       "direction": "long75",
       "rsi": 77.86,
       "prev_rsi": 74.01,
@@ -1462,7 +1462,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=PH&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=PH",
       "direction": "long75",
       "rsi": 77.54,
       "prev_rsi": 72.22,
@@ -1491,7 +1491,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=OKE&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=OKE",
       "direction": "long75",
       "rsi": 77.28,
       "prev_rsi": 73.81,
@@ -1521,7 +1521,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ODFL&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ODFL",
       "direction": "long75",
       "rsi": 76.96,
       "prev_rsi": 73.12,
@@ -1550,7 +1550,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=NSC&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=NSC",
       "direction": "long75",
       "rsi": 77.32,
       "prev_rsi": 71.85,
@@ -1580,7 +1580,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=NFLX&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=NFLX",
       "direction": "long75",
       "rsi": 78.64,
       "prev_rsi": 73.85,
@@ -1609,7 +1609,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=NEE&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=NEE",
       "direction": "long75",
       "rsi": 76.73,
       "prev_rsi": 71.24,
@@ -1638,7 +1638,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MO&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MO",
       "direction": "long75",
       "rsi": 76.76,
       "prev_rsi": 72.49,
@@ -1667,7 +1667,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MET&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MET",
       "direction": "long75",
       "rsi": 76.01,
       "prev_rsi": 71.38,
@@ -1696,7 +1696,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MCK&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MCK",
       "direction": "long75",
       "rsi": 75.59,
       "prev_rsi": 70.49,
@@ -1725,7 +1725,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MA&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MA",
       "direction": "long75",
       "rsi": 75.65,
       "prev_rsi": 74.62,
@@ -1754,7 +1754,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=LH&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=LH",
       "direction": "long75",
       "rsi": 75.44,
       "prev_rsi": 70.36,
@@ -1783,7 +1783,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=LDOS&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=LDOS",
       "direction": "long75",
       "rsi": 75.97,
       "prev_rsi": 71.47,
@@ -1813,7 +1813,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ISRG&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ISRG",
       "direction": "long75",
       "rsi": 75.66,
       "prev_rsi": 73.77,
@@ -1842,7 +1842,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=IEX&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=IEX",
       "direction": "long75",
       "rsi": 75.16,
       "prev_rsi": 72.82,
@@ -1872,7 +1872,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=IDXX&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=IDXX",
       "direction": "long75",
       "rsi": 75.48,
       "prev_rsi": 73.29,
@@ -1901,7 +1901,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=HSIC&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=HSIC",
       "direction": "long75",
       "rsi": 76.27,
       "prev_rsi": 72.16,
@@ -1930,7 +1930,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=EXE&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=EXE",
       "direction": "long75",
       "rsi": 75.3,
       "prev_rsi": 74.78,
@@ -1960,7 +1960,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CSX&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CSX",
       "direction": "long75",
       "rsi": 75.06,
       "prev_rsi": 68.21,
@@ -1989,7 +1989,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=COF&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=COF",
       "direction": "long75",
       "rsi": 78.88,
       "prev_rsi": 74.73,
@@ -2018,7 +2018,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CHTR&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CHTR",
       "direction": "long75",
       "rsi": 75.28,
       "prev_rsi": 71.03,
@@ -2047,7 +2047,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CBRE&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CBRE",
       "direction": "long75",
       "rsi": 77.56,
       "prev_rsi": 72.9,
@@ -2076,7 +2076,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CAH&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CAH",
       "direction": "long75",
       "rsi": 77.34,
       "prev_rsi": 68.06,
@@ -2105,7 +2105,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=BNY&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=BNY",
       "direction": "long75",
       "rsi": 76.49,
       "prev_rsi": 72.53,
@@ -2134,7 +2134,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=BLK&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=BLK",
       "direction": "long75",
       "rsi": 78.28,
       "prev_rsi": 74.06,
@@ -2163,7 +2163,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=BBY&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=BBY",
       "direction": "long75",
       "rsi": 77.64,
       "prev_rsi": 73.3,
@@ -2192,7 +2192,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=AXP&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=AXP",
       "direction": "long75",
       "rsi": 76.65,
       "prev_rsi": 74.23,
@@ -2222,7 +2222,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=AAPL&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=AAPL",
       "direction": "long75",
       "rsi": 76.2,
       "prev_rsi": 73.17,
@@ -2251,7 +2251,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=V&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=V",
       "direction": "long75",
       "rsi": 77.42,
       "prev_rsi": 73.98,
@@ -2280,7 +2280,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TRV&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TRV",
       "direction": "long75",
       "rsi": 76.67,
       "prev_rsi": 72.67,
@@ -2309,7 +2309,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=SLB&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=SLB",
       "direction": "long75",
       "rsi": 76.18,
       "prev_rsi": 71.01,
@@ -2338,7 +2338,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ROK&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ROK",
       "direction": "long75",
       "rsi": 76.45,
       "prev_rsi": 67.62,
@@ -2367,7 +2367,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=RCL&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=RCL",
       "direction": "long75",
       "rsi": 80.11,
       "prev_rsi": 74.94,
@@ -2396,7 +2396,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=OKTA&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=OKTA",
       "direction": "long75",
       "rsi": 76.49,
       "prev_rsi": 74.37,
@@ -2425,7 +2425,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=NUE&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=NUE",
       "direction": "long75",
       "rsi": 76.29,
       "prev_rsi": 71.23,
@@ -2454,7 +2454,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MSI&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MSI",
       "direction": "long75",
       "rsi": 76.19,
       "prev_rsi": 72.8,
@@ -2484,7 +2484,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MSFT&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MSFT",
       "direction": "long75",
       "rsi": 75.29,
       "prev_rsi": 71.63,
@@ -2514,7 +2514,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=KDP&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=KDP",
       "direction": "long75",
       "rsi": 76.52,
       "prev_rsi": 65.91,
@@ -2543,7 +2543,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=JBHT&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=JBHT",
       "direction": "long75",
       "rsi": 77.0,
       "prev_rsi": 72.76,
@@ -2572,7 +2572,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=IVZ&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=IVZ",
       "direction": "long75",
       "rsi": 75.68,
       "prev_rsi": 71.72,
@@ -2601,7 +2601,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ITW&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ITW",
       "direction": "long75",
       "rsi": 78.76,
       "prev_rsi": 74.21,
@@ -2630,7 +2630,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=IBM&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=IBM",
       "direction": "long75",
       "rsi": 75.32,
       "prev_rsi": 68.81,
@@ -2659,7 +2659,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=IBKR&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=IBKR",
       "direction": "long75",
       "rsi": 77.75,
       "prev_rsi": 73.44,
@@ -2688,7 +2688,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=HUBB&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=HUBB",
       "direction": "long75",
       "rsi": 77.29,
       "prev_rsi": 72.64,
@@ -2717,7 +2717,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=DPZ&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=DPZ",
       "direction": "long75",
       "rsi": 75.63,
       "prev_rsi": 74.25,
@@ -2746,7 +2746,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=DOV&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=DOV",
       "direction": "long75",
       "rsi": 76.3,
       "prev_rsi": 73.03,
@@ -2775,7 +2775,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=COP&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=COP",
       "direction": "long75",
       "rsi": 76.86,
       "prev_rsi": 74.6,
@@ -2804,7 +2804,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CINF&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CINF",
       "direction": "long75",
       "rsi": 75.76,
       "prev_rsi": 71.33,
@@ -2833,7 +2833,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CDW&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CDW",
       "direction": "long75",
       "rsi": 78.6,
       "prev_rsi": 73.07,
@@ -2863,7 +2863,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=BKR&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=BKR",
       "direction": "long75",
       "rsi": 75.86,
       "prev_rsi": 72.32,
@@ -2892,7 +2892,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=AON&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=AON",
       "direction": "long75",
       "rsi": 78.17,
       "prev_rsi": 73.24,
@@ -2922,7 +2922,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=AMZN&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=AMZN",
       "direction": "long75",
       "rsi": 79.2,
       "prev_rsi": 73.68,
@@ -2951,7 +2951,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=VZ&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=VZ",
       "direction": "long75",
       "rsi": 81.15,
       "prev_rsi": 70.52,
@@ -2981,7 +2981,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TMUS&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TMUS",
       "direction": "long75",
       "rsi": 77.48,
       "prev_rsi": 52.88,
@@ -3010,7 +3010,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=T&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=T",
       "direction": "long75",
       "rsi": 83.28,
       "prev_rsi": 74.17,
@@ -3039,7 +3039,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=PSX&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=PSX",
       "direction": "long75",
       "rsi": 82.21,
       "prev_rsi": 72.27,
@@ -3069,7 +3069,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=PANW&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=PANW",
       "direction": "long75",
       "rsi": 82.94,
       "prev_rsi": 67.39,
@@ -3098,7 +3098,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=NCLH&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=NCLH",
       "direction": "long75",
       "rsi": 84.16,
       "prev_rsi": 67.97,
@@ -3127,7 +3127,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MPC&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MPC",
       "direction": "long75",
       "rsi": 81.82,
       "prev_rsi": 69.97,
@@ -3156,7 +3156,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MMM&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MMM",
       "direction": "long75",
       "rsi": 76.85,
       "prev_rsi": 65.51,
@@ -3185,7 +3185,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=KMI&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=KMI",
       "direction": "long75",
       "rsi": 76.62,
       "prev_rsi": 65.84,
@@ -3214,7 +3214,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=KKR&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=KKR",
       "direction": "long75",
       "rsi": 77.33,
       "prev_rsi": 68.34,
@@ -3243,7 +3243,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=HCA&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=HCA",
       "direction": "long75",
       "rsi": 80.47,
       "prev_rsi": 67.69,
@@ -3272,7 +3272,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=HAS&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=HAS",
       "direction": "short25",
       "rsi": 22.52,
       "prev_rsi": 36.53,
@@ -3301,7 +3301,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=HAL&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=HAL",
       "direction": "long75",
       "rsi": 79.09,
       "prev_rsi": 71.82,
@@ -3330,7 +3330,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=FTV&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=FTV",
       "direction": "long75",
       "rsi": 76.18,
       "prev_rsi": 68.62,
@@ -3360,7 +3360,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=FTNT&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=FTNT",
       "direction": "long75",
       "rsi": 86.84,
       "prev_rsi": 70.33,
@@ -3389,7 +3389,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=FISV&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=FISV",
       "direction": "long75",
       "rsi": 76.59,
       "prev_rsi": 70.36,
@@ -3418,7 +3418,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=EOG&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=EOG",
       "direction": "long75",
       "rsi": 76.68,
       "prev_rsi": 68.66,
@@ -3447,7 +3447,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=DRI&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=DRI",
       "direction": "long75",
       "rsi": 81.36,
       "prev_rsi": 60.22,
@@ -3476,7 +3476,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=DLR&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=DLR",
       "direction": "long75",
       "rsi": 75.23,
       "prev_rsi": 67.87,
@@ -3505,7 +3505,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=D&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=D",
       "direction": "long75",
       "rsi": 75.04,
       "prev_rsi": 69.15,
@@ -3535,7 +3535,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CSCO&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CSCO",
       "direction": "long75",
       "rsi": 76.78,
       "prev_rsi": 65.45,
@@ -3565,7 +3565,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CRWD&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CRWD",
       "direction": "long75",
       "rsi": 76.8,
       "prev_rsi": 58.74,
@@ -3594,7 +3594,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CHRW&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CHRW",
       "direction": "long75",
       "rsi": 79.99,
       "prev_rsi": 73.4,
@@ -3623,7 +3623,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CCL&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CCL",
       "direction": "long75",
       "rsi": 84.74,
       "prev_rsi": 69.04,
@@ -3652,7 +3652,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=C&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=C",
       "direction": "long75",
       "rsi": 75.66,
       "prev_rsi": 65.91,
@@ -3682,7 +3682,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=AXON&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=AXON",
       "direction": "long75",
       "rsi": 79.05,
       "prev_rsi": 69.91,
@@ -3712,7 +3712,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=APP&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=APP",
       "direction": "long75",
       "rsi": 75.17,
       "prev_rsi": 58.73,
@@ -3741,7 +3741,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ALL&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ALL",
       "direction": "long75",
       "rsi": 75.97,
       "prev_rsi": 62.27,
@@ -3770,7 +3770,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=AKAM&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=AKAM",
       "direction": "long75",
       "rsi": 77.54,
       "prev_rsi": 60.72,
@@ -3799,7 +3799,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=BRK.B&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=BRK.B",
       "direction": "long75",
       "rsi": 75.37,
       "prev_rsi": 69.71,
@@ -3829,7 +3829,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MU&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MU",
       "direction": "long75",
       "rsi": 75.76,
       "prev_rsi": 74.88,
@@ -3859,7 +3859,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=PLTR&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=PLTR",
       "direction": "long75",
       "rsi": 75.06,
       "prev_rsi": 74.9,
@@ -3889,7 +3889,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MCHP&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MCHP",
       "direction": "long75",
       "rsi": 76.21,
       "prev_rsi": 74.77,
@@ -3919,7 +3919,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=DDOG&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=DDOG",
       "direction": "long75",
       "rsi": 75.64,
       "prev_rsi": 73.59,
@@ -3948,7 +3948,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=JPM&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=JPM",
       "direction": "long75",
       "rsi": 76.39,
       "prev_rsi": 74.66,
@@ -3977,7 +3977,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=HPQ&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=HPQ",
       "direction": "long75",
       "rsi": 76.52,
       "prev_rsi": 74.98,
@@ -4006,7 +4006,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=BAC&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=BAC",
       "direction": "long75",
       "rsi": 75.05,
       "prev_rsi": 74.3,
@@ -4035,7 +4035,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TPL&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TPL",
       "direction": "long75",
       "rsi": 79.42,
       "prev_rsi": 74.46,
@@ -4065,7 +4065,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=KLAC&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=KLAC",
       "direction": "long75",
       "rsi": 76.07,
       "prev_rsi": 74.78,
@@ -4095,7 +4095,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=INTC&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=INTC",
       "direction": "long75",
       "rsi": 76.09,
       "prev_rsi": 73.65,
@@ -4125,7 +4125,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=AMAT&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=AMAT",
       "direction": "long75",
       "rsi": 75.92,
       "prev_rsi": 74.33,
@@ -4154,7 +4154,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=WFC&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=WFC",
       "direction": "long75",
       "rsi": 77.12,
       "prev_rsi": 74.38,
@@ -4183,7 +4183,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=APO&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=APO",
       "direction": "long75",
       "rsi": 75.76,
       "prev_rsi": 74.69,
@@ -4212,7 +4212,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=VLO&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=VLO",
       "direction": "long75",
       "rsi": 77.32,
       "prev_rsi": 73.86,
@@ -4242,7 +4242,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TXN&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TXN",
       "direction": "long75",
       "rsi": 76.05,
       "prev_rsi": 74.61,
@@ -4272,7 +4272,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TER&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TER",
       "direction": "long75",
       "rsi": 76.17,
       "prev_rsi": 74.82,
@@ -4301,7 +4301,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TEL&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TEL",
       "direction": "long75",
       "rsi": 75.81,
       "prev_rsi": 70.57,
@@ -4331,7 +4331,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=SNDK&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=SNDK",
       "direction": "long75",
       "rsi": 75.35,
       "prev_rsi": 74.4,
@@ -4361,7 +4361,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=NXPI&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=NXPI",
       "direction": "long75",
       "rsi": 76.73,
       "prev_rsi": 74.27,
@@ -4390,7 +4390,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MKC&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MKC",
       "direction": "short25",
       "rsi": 24.05,
       "prev_rsi": 25.22,
@@ -4420,7 +4420,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=LRCX&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=LRCX",
       "direction": "long75",
       "rsi": 75.89,
       "prev_rsi": 74.84,
@@ -4449,7 +4449,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=AME&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=AME",
       "direction": "long75",
       "rsi": 75.9,
       "prev_rsi": 73.99,
@@ -4478,7 +4478,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ZBRA&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ZBRA",
       "direction": "long75",
       "rsi": 82.84,
       "prev_rsi": 66.07,
@@ -4508,7 +4508,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=WDC&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=WDC",
       "direction": "long75",
       "rsi": 81.88,
       "prev_rsi": 70.89,
@@ -4537,7 +4537,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=VRT&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=VRT",
       "direction": "long75",
       "rsi": 81.17,
       "prev_rsi": 65.38,
@@ -4566,7 +4566,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TMO&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TMO",
       "direction": "long75",
       "rsi": 75.31,
       "prev_rsi": 70.93,
@@ -4596,7 +4596,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=STX&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=STX",
       "direction": "long75",
       "rsi": 84.61,
       "prev_rsi": 71.54,
@@ -4625,7 +4625,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=SMCI&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=SMCI",
       "direction": "long75",
       "rsi": 83.45,
       "prev_rsi": 70.77,
@@ -4654,7 +4654,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=RDDT&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=RDDT",
       "direction": "long75",
       "rsi": 75.61,
       "prev_rsi": 68.77,
@@ -4684,7 +4684,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=QCOM&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=QCOM",
       "direction": "long75",
       "rsi": 79.46,
       "prev_rsi": 66.61,
@@ -4713,7 +4713,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=Q&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=Q",
       "direction": "long75",
       "rsi": 80.98,
       "prev_rsi": 71.17,
@@ -4742,7 +4742,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=PWR&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=PWR",
       "direction": "long75",
       "rsi": 81.58,
       "prev_rsi": 64.42,
@@ -4771,7 +4771,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ON&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ON",
       "direction": "long75",
       "rsi": 75.0,
       "prev_rsi": 61.25,
@@ -4801,7 +4801,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=NVDA&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=NVDA",
       "direction": "long75",
       "rsi": 79.32,
       "prev_rsi": 55.66,
@@ -4830,7 +4830,7 @@
       "indices": [
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=NBIS&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=NBIS",
       "direction": "long75",
       "rsi": 84.75,
       "prev_rsi": 70.62,
@@ -4859,7 +4859,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MS&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MS",
       "direction": "long75",
       "rsi": 78.17,
       "prev_rsi": 60.8,
@@ -4889,7 +4889,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MRVL&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MRVL",
       "direction": "long75",
       "rsi": 76.42,
       "prev_rsi": 63.04,
@@ -4919,7 +4919,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MRNA&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MRNA",
       "direction": "long75",
       "rsi": 80.67,
       "prev_rsi": 49.54,
@@ -4949,7 +4949,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MPWR&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MPWR",
       "direction": "long75",
       "rsi": 76.58,
       "prev_rsi": 61.72,
@@ -4979,7 +4979,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=META&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=META",
       "direction": "long75",
       "rsi": 78.89,
       "prev_rsi": 60.97,
@@ -5008,7 +5008,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MCK&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MCK",
       "direction": "short25",
       "rsi": 19.49,
       "prev_rsi": 30.86,
@@ -5037,7 +5037,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MCD&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=MCD",
       "direction": "short25",
       "rsi": 23.4,
       "prev_rsi": 26.93,
@@ -5067,7 +5067,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=LITE&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=LITE",
       "direction": "long75",
       "rsi": 80.22,
       "prev_rsi": 68.5,
@@ -5096,7 +5096,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=JCI&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=JCI",
       "direction": "long75",
       "rsi": 79.57,
       "prev_rsi": 64.18,
@@ -5125,7 +5125,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=HPE&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=HPE",
       "direction": "long75",
       "rsi": 78.12,
       "prev_rsi": 62.49,
@@ -5154,7 +5154,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=HOOD&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=HOOD",
       "direction": "long75",
       "rsi": 75.74,
       "prev_rsi": 49.08,
@@ -5183,7 +5183,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=GS&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=GS",
       "direction": "long75",
       "rsi": 78.92,
       "prev_rsi": 63.95,
@@ -5213,7 +5213,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=GOOGL&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=GOOGL",
       "direction": "long75",
       "rsi": 76.72,
       "prev_rsi": 53.88,
@@ -5243,7 +5243,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=GOOG&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=GOOG",
       "direction": "long75",
       "rsi": 75.88,
       "prev_rsi": 52.38,
@@ -5272,7 +5272,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=GNRC&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=GNRC",
       "direction": "long75",
       "rsi": 77.22,
       "prev_rsi": 68.26,
@@ -5301,7 +5301,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=GLW&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=GLW",
       "direction": "long75",
       "rsi": 81.14,
       "prev_rsi": 67.71,
@@ -5330,7 +5330,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=GEV&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=GEV",
       "direction": "long75",
       "rsi": 82.04,
       "prev_rsi": 71.77,
@@ -5359,7 +5359,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=FLEX&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=FLEX",
       "direction": "long75",
       "rsi": 81.29,
       "prev_rsi": 72.46,
@@ -5388,7 +5388,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=FIX&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=FIX",
       "direction": "long75",
       "rsi": 84.52,
       "prev_rsi": 69.76,
@@ -5417,7 +5417,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ETN&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ETN",
       "direction": "long75",
       "rsi": 80.66,
       "prev_rsi": 59.08,
@@ -5446,7 +5446,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=EQIX&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=EQIX",
       "direction": "long75",
       "rsi": 79.58,
       "prev_rsi": 67.56,
@@ -5475,7 +5475,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=EME&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=EME",
       "direction": "long75",
       "rsi": 83.19,
       "prev_rsi": 68.38,
@@ -5504,7 +5504,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ECHO&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ECHO",
       "direction": "long75",
       "rsi": 75.3,
       "prev_rsi": 52.27,
@@ -5533,7 +5533,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=DELL&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=DELL",
       "direction": "long75",
       "rsi": 81.18,
       "prev_rsi": 66.26,
@@ -5563,7 +5563,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CEG&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CEG",
       "direction": "long75",
       "rsi": 78.81,
       "prev_rsi": 67.06,
@@ -5592,7 +5592,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CAT&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CAT",
       "direction": "long75",
       "rsi": 76.57,
       "prev_rsi": 60.93,
@@ -5621,7 +5621,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=BE&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=BE",
       "direction": "long75",
       "rsi": 80.88,
       "prev_rsi": 63.5,
@@ -5650,7 +5650,7 @@
       "indices": [
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ASML&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ASML",
       "direction": "long75",
       "rsi": 76.28,
       "prev_rsi": 60.0,
@@ -5679,7 +5679,7 @@
       "indices": [
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ARM&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ARM",
       "direction": "long75",
       "rsi": 79.74,
       "prev_rsi": 63.04,
@@ -5708,7 +5708,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=APH&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=APH",
       "direction": "long75",
       "rsi": 79.99,
       "prev_rsi": 60.22,
@@ -5738,7 +5738,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=AMD&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=AMD",
       "direction": "long75",
       "rsi": 79.38,
       "prev_rsi": 67.41,
@@ -5767,7 +5767,7 @@
       "indices": [
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ALAB&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ALAB",
       "direction": "long75",
       "rsi": 80.74,
       "prev_rsi": 67.16,
@@ -5797,7 +5797,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ADI&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ADI",
       "direction": "long75",
       "rsi": 75.35,
       "prev_rsi": 59.87,
@@ -5828,7 +5828,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=VST&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=VST",
       "direction": "long75",
       "rsi": 73.77,
       "prev_rsi": 72.72,
@@ -5854,7 +5854,7 @@
       "indices": [
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=RKLB&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=RKLB",
       "direction": "long75",
       "rsi": 73.65,
       "prev_rsi": 72.54,
@@ -5881,7 +5881,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TSLA&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TSLA",
       "direction": "long75",
       "rsi": 73.04,
       "prev_rsi": 67.65,
@@ -5907,7 +5907,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=HII&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=HII",
       "direction": "long75",
       "rsi": 72.99,
       "prev_rsi": 72.16,
@@ -5933,7 +5933,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=GE&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=GE",
       "direction": "long75",
       "rsi": 72.52,
       "prev_rsi": 69.77,
@@ -5959,7 +5959,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=RL&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=RL",
       "direction": "long75",
       "rsi": 71.43,
       "prev_rsi": 70.13,
@@ -5985,7 +5985,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=STLD&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=STLD",
       "direction": "long75",
       "rsi": 70.49,
       "prev_rsi": 67.77,
@@ -6011,7 +6011,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=LHX&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=LHX",
       "direction": "long75",
       "rsi": 69.09,
       "prev_rsi": 64.69,
@@ -6037,7 +6037,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=BA&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=BA",
       "direction": "long75",
       "rsi": 68.72,
       "prev_rsi": 69.26,
@@ -6063,7 +6063,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=LMT&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=LMT",
       "direction": "long75",
       "rsi": 68.3,
       "prev_rsi": 65.92,
@@ -6090,7 +6090,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=FANG&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=FANG",
       "direction": "long75",
       "rsi": 67.73,
       "prev_rsi": 63.06,
@@ -6116,7 +6116,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=APA&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=APA",
       "direction": "long75",
       "rsi": 67.6,
       "prev_rsi": 66.2,
@@ -6142,7 +6142,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=GPN&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=GPN",
       "direction": "long75",
       "rsi": 67.44,
       "prev_rsi": 73.66,
@@ -6168,7 +6168,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=SN&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=SN",
       "direction": "long75",
       "rsi": 67.3,
       "prev_rsi": 67.22,
@@ -6194,7 +6194,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=FSLR&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=FSLR",
       "direction": "long75",
       "rsi": 67.0,
       "prev_rsi": 63.52,
@@ -6220,7 +6220,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ZTS&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=ZTS",
       "direction": "long75",
       "rsi": 66.56,
       "prev_rsi": 66.15,
@@ -6247,7 +6247,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=PYPL&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=PYPL",
       "direction": "long75",
       "rsi": 66.18,
       "prev_rsi": 68.0,
@@ -6273,7 +6273,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=FCX&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=FCX",
       "direction": "long75",
       "rsi": 65.77,
       "prev_rsi": 69.53,
@@ -6299,7 +6299,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CVS&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CVS",
       "direction": "long75",
       "rsi": 65.38,
       "prev_rsi": 58.2,
@@ -6325,7 +6325,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=KR&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=KR",
       "direction": "long75",
       "rsi": 65.25,
       "prev_rsi": 62.67,
@@ -6353,7 +6353,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=NKE&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=NKE",
       "direction": "short25",
       "rsi": 28.05,
       "prev_rsi": 33.5,
@@ -6379,7 +6379,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TWLO&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=TWLO",
       "direction": "short25",
       "rsi": 29.06,
       "prev_rsi": 30.1,
@@ -6405,7 +6405,7 @@
       "indices": [
         "SP500"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=PODD&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=PODD",
       "direction": "short25",
       "rsi": 34.72,
       "prev_rsi": 36.81,
@@ -6432,7 +6432,7 @@
         "SP500",
         "NDX100"
       ],
-      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CPRT&interval=30",
+      "tv_url": "https://www.tradingview.com/chart/hOdlnOga/?symbol=CPRT",
       "direction": "short25",
       "rsi": 34.95,
       "prev_rsi": 42.48,
