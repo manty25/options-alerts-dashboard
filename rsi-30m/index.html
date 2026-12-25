@@ -356,9 +356,25 @@ footer {
   font-size: 0.8rem;
   text-align: center;
 }
+.tabs {
+  display: flex; gap: 6px; padding: 10px 24px 0; background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+.tabs a {
+  text-decoration: none; color: var(--muted); font-weight: 650; font-size: 0.92rem;
+  padding: 8px 14px; border: 1px solid transparent; border-bottom: none;
+  border-radius: 8px 8px 0 0;
+}
+.tabs a.active {
+  color: var(--text); background: var(--bg); border-color: var(--border);
+}
 </style>
 </head>
 <body>
+<nav class="tabs" aria-label="Dashboard tabs">
+  <a class="active" href="../" aria-current="page">30m RSI</a>
+  <a href="../events/">Events &amp; Crowd</a>
+</nav>
 <header>
   <div class="wrap">
     <div class="head-top">
