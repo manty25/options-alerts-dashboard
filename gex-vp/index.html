@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GEX + VP</title>
+<meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)"/>
+<meta name="theme-color" content="#f5f7fb" media="(prefers-color-scheme: light)"/>
+<style>
+:root {
+  --bg: #0d1117; --surface: #161b22; --surface-2: #1c222b; --border: #30363d;
+  --text: #e6edf3; --muted: #8b949e; --accent: #58a6ff;
+  --long: #3fb950; --long-bg: rgba(63, 185, 80, 0.14);
+  --short: #f85149; --short-bg: rgba(248, 81, 73, 0.14);
+  --fresh: #d29922; --fresh-bg: rgba(210, 153, 34, 0.16);
+  --chip-bg: #21262d; --row-hover: rgba(88, 166, 255, 0.08);
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f5f7fb; --surface: #ffffff; --surface-2: #f0f3f9; --border: #d0d7de;
+    --text: #1f2328; --muted: #59636e; --accent: #0969da;
+    --long: #1a7f37; --long-bg: rgba(26, 127, 55, 0.12);
+    --short: #cf222e; --short-bg: rgba(207, 34, 46, 0.11);
+    --fresh: #9a6700; --fresh-bg: rgba(154, 103, 0, 0.13);
+    --chip-bg: #eaeef2; --row-hover: rgba(9, 105, 218, 0.06);
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+  background: var(--bg); color: var(--text); line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+.tabs {
+  display: flex; gap: 6px; padding: 10px 24px 0; background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+.tabs a {
+  text-decoration: none; color: var(--muted); font-weight: 650; font-size: 0.92rem;
+  padding: 8px 14px; border: 1px solid transparent; border-bottom: none;
+  border-radius: 8px 8px 0 0;
+}
+.tabs a.active {
+  color: var(--text); background: var(--bg); border-color: var(--border);
+}
+header { border-bottom: 1px solid var(--border); background: var(--surface); padding: 18px 24px 16px; }
+.wrap { max-width: 1360px; margin: 0 auto; }
+h1 { margin: 0; font-size: 1.45rem; font-weight: 700; letter-spacing: -0.015em; }
+.subtitle { margin-top: 6px; color: var(--muted); font-size: 0.87rem; }
+.disclaimer {
+  margin-top: 10px; display: inline-block; padding: 6px 10px; border-radius: 6px;
+  background: var(--surface-2); border: 1px solid var(--border); color: var(--muted); font-size: 0.82rem;
+}
+main { padding: 18px 24px 48px; }
+.status { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.stat {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
+  padding: 8px 12px; font-size: 0.86rem;
+}
+.stat b { font-variant-numeric: tabular-nums; }
+details.health {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+  padding: 8px 12px; margin-bottom: 16px;
+}
+details.health summary { cursor: pointer; font-weight: 650; }
+details.health ul { margin: 8px 0 4px; padding-left: 18px; color: var(--muted); font-size: 0.82rem; }
+h2 { font-size: 1.02rem; margin: 8px 0 10px; }
+.cards { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin-bottom: 18px; }
+@media (max-width: 1100px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .cards { grid-template-columns: 1fr; } }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
+.card .score { font-size: 1.4rem; font-weight: 750; font-variant-numeric: tabular-nums; }
+.card h3 { margin: 4px 0; font-size: 0.95rem; }
+.card p { margin: 6px 0 0; font-size: 0.82rem; }
+.muted { color: var(--muted); }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0 12px; }
+.filters .lbl { color: var(--muted); font-size: 0.78rem; margin-left: 4px; }
+.pill {
+  border: 1px solid var(--border); background: var(--chip-bg); color: var(--text);
+  border-radius: 999px; padding: 4px 10px; font-size: 0.8rem; cursor: pointer;
+}
+.pill.on { border-color: var(--accent); color: var(--accent); }
+input[type=search], input[type=number] {
+  border: 1px solid var(--border); background: var(--surface);
+  color: var(--text); border-radius: 8px; padding: 6px 10px; font-size: 0.88rem;
+}
+input[type=search] { min-width: 220px; flex: 1; }
+input[type=number] { width: 84px; }
+.table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
+table { width: 100%; border-collapse: collapse; font-size: 0.84rem; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 8px 9px; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { color: var(--muted); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.03em; cursor: pointer; white-space: nowrap; }
+tr:hover td { background: var(--row-hover); }
+a { color: var(--accent); }
+.badge {
+  display: inline-block; border-radius: 999px; padding: 1px 7px; font-size: 0.74rem;
+  background: var(--chip-bg); border: 1px solid var(--border); white-space: nowrap;
+}
+.above { color: var(--long); background: var(--long-bg); }
+.approaching { color: var(--fresh); background: var(--fresh-bg); }
+.below { color: var(--short); background: var(--short-bg); }
+.sym { font-weight: 700; }
+footer { border-top: 1px solid var(--border); padding: 16px 24px 28px; color: var(--muted); font-size: 0.8rem; text-align: center; }
+</style>
+</head>
+<body>
+<nav class="tabs" aria-label="Dashboard tabs">
+  <a href="../">30m RSI</a>
+  <a href="../events/">Events &amp; Crowd</a>
+  <a class="active" href="./" aria-current="page">GEX + VP</a>
+</nav>
+<header>
+  <div class="wrap">
+    <h1>GEX + Volume Profile + 5m VWAP</h1>
+    <div class="subtitle">
+      Generated <strong>2026-12-24 22:56:04 ET</strong> ·
+      Latest session <strong>2026-12-24</strong> ·
+      Coverage <strong>40/40</strong> ·
+      Runtime <strong>14.64s</strong> ·
+      Prototype, not a scheduled routine
+    </div>
+    <div class="disclaimer">
+      Structural criteria fit only, not trade desirability, not trade advice, and not a recommendation.
+      Fit score is 0–100, up to 25 points per layer (L1 GEX, L2 volume profile, L3 resistance/gap, L4 5m VWAP/pin bars).
+    </div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <div class="status">
+      <div class="stat">Generated <b>2026-12-24 22:56:04 ET</b></div>
+      <div class="stat">As-of cutoff <b>2026-12-24 22:55:50 ET</b></div>
+      <div class="stat">Coverage <b>40/40</b></div>
+      <div class="stat">Failed <b>0</b> · Stale <b>0</b></div>
+      <div class="stat">Runtime <b>14.64s</b></div>
+    </div>
+    <details class="health" open>
+      <summary>Data quality / caveats</summary>
+      <ul>
+        <li>Yahoo options quotes can be delayed about 15 minutes. Open interest is the prior session's published overnight figure, not live intraday OI.</li>
+        <li>Dealer sign convention is assumed: calls positive GEX, puts negative GEX. Free chains do not show trade side, so this is not verified dealer positioning.</li>
+        <li>Across scanned chains: zero-bid contracts <b>2676</b>, zero or missing open interest <b>661</b>, IV fallbacks <b>127</b>, wide spreads <b>3571</b>.</li>
+        <li>Incomplete session tail: <b>16</b> symbols (last returned bar ended 2026-12-24 12:50 ET): SPY, IWM, ORCL, CRM, UNH, LLY, JPM, GS, BAC, XOM, CVX, GEV, VST, BA, LMT, IONQ. Spot, VWAP, and pin bars for those symbols use the last bar Yahoo returned.</li>
+        <li>Unfilled overhead gaps have no maximum age, so an older gap can still be the selected gap fill.</li>
+      </ul>
+      <details>
+        <summary class="muted">Full limitation notes from the scan file</summary>
+        <ul><li>Options chains are Yahoo Finance snapshots. Quotes can be delayed about 15 minutes, and open interest is the prior session&#x27;s published open interest, not live intraday OI.</li><li>Dealer sign convention is assumed: calls contribute positive GEX and puts contribute negative GEX (dealers long calls, short puts). Free chains do not show whether a contract was bought or sold, so this is not verified dealer positioning.</li><li>Gamma is Black-Scholes from each contract&#x27;s implied volatility, spot, strike, and calendar time to 16:00 ET on expiration. Dividend yield is assumed 0. Risk-free rate is 0.045.</li><li>Layer scores are prototype criteria-fit points, not a forecast.</li><li>GEX unavailable for: none.</li><li>Incomplete 5-minute tail on the latest session (Yahoo did not return the final bars): SPY last bar ended 2026-12-24 12:50 ET, IWM last bar ended 2026-12-24 12:50 ET, ORCL last bar ended 2026-12-24 12:50 ET, CRM last bar ended 2026-12-24 12:50 ET, UNH last bar ended 2026-12-24 12:50 ET, LLY last bar ended 2026-12-24 12:50 ET, JPM last bar ended 2026-12-24 12:50 ET, GS last bar ended 2026-12-24 12:50 ET, BAC last bar ended 2026-12-24 12:50 ET, XOM last bar ended 2026-12-24 12:50 ET, CVX last bar ended 2026-12-24 12:50 ET, GEV last bar ended 2026-12-24 12:50 ET, VST last bar ended 2026-12-24 12:50 ET, BA last bar ended 2026-12-24 12:50 ET, LMT last bar ended 2026-12-24 12:50 ET, IONQ last bar ended 2026-12-24 12:50 ET. Spot, VWAP, and pin bars for those symbols use the last bar Yahoo returned.</li><li>Across scanned chains: zero-bid contracts 2676, zero or missing open interest 661, IV fallbacks 127, skipped contracts 0.</li></ul>
+      </details>
+    </details>
+
+    <h2>Top setups · highest structural fit</h2>
+    <p class="muted">Candidates matching the structural checks. Fit scores measure structural criteria fit only, not trade desirability.</p>
+    <div class="cards">
+      <article class="card">
+  <div class="muted">#1 · structural fit</div>
+  <div class="score">94<span class="muted" style="font-size:0.8rem;font-weight:500"> / 100</span></div>
+  <h3><a class="sym" href="https://www.tradingview.com/chart/hOdlnOga/?symbol=BAC" target="_blank" rel="noopener">BAC</a></h3>
+  <p class="muted">L1 GEX 25 · L2 VP 25 · L3 Res/Gap 25 · L4 VWAP/Pins 19</p>
+  <p>Spot <b>47.41</b></p>
+  <p>GEX anchor <b>47.00</b> · magnet <b>48.00</b> · overhead +GEX nodes <b>4</b></p>
+  <p>POC 46.83 · distance <b>+1.22%</b> · coiled ≤1.5%</p>
+  <p>Resistance <b>47.49</b> · 3 touches</p>
+  <p>Overhead thinness <b>0.105</b></p>
+  <p>Gap fill 48.50 (+2.31%, in +1% to +6%, formed 2026-12-03)</p>
+  <p>5m VWAP 47.27 · <b>above</b> · pin bars <b>1</b></p>
+  <p class="muted">Incomplete 5m tail: last bar ended 2026-12-24 12:50 ET.</p>
+</article>
+<article class="card">
+  <div class="muted">#2 · structural fit</div>
+  <div class="score">94<span class="muted" style="font-size:0.8rem;font-weight:500"> / 100</span></div>
+  <h3><a class="sym" href="https://www.tradingview.com/chart/hOdlnOga/?symbol=QQQ" target="_blank" rel="noopener">QQQ</a></h3>
+  <p class="muted">L1 GEX 25 · L2 VP 25 · L3 Res/Gap 25 · L4 VWAP/Pins 19</p>
+  <p>Spot <b>680.77</b></p>
+  <p>GEX anchor <b>670.00</b> · magnet <b>685.00</b> · overhead +GEX nodes <b>15</b></p>
+  <p>POC 676.50 · distance <b>+0.63%</b> · coiled ≤1.5%</p>
+  <p>Resistance <b>683.06</b> · 5 touches</p>
+  <p>Overhead thinness <b>0.204</b></p>
+  <p>Gap fill 711.62 (+4.53%, in +1% to +6%, formed 2026-10-30)</p>
+  <p>5m VWAP 681.71 · <b>approaching</b> · pin bars <b>2</b></p>
+  
+</article>
+<article class="card">
+  <div class="muted">#3 · structural fit</div>
+  <div class="score">90<span class="muted" style="font-size:0.8rem;font-weight:500"> / 100</span></div>
+  <h3><a class="sym" href="https://www.tradingview.com/chart/hOdlnOga/?symbol=HOOD" target="_blank" rel="noopener">HOOD</a></h3>
+  <p class="muted">L1 GEX 21 · L2 VP 19 · L3 Res/Gap 25 · L4 VWAP/Pins 25</p>
+  <p>Spot <b>76.62</b></p>
+  <p>GEX anchor <b>80.00</b> · magnet <b>80.00</b> · overhead +GEX nodes <b>3</b></p>
+  <p>POC 75.44 · distance <b>+1.56%</b></p>
+  <p>Resistance <b>76.81</b> · 3 touches</p>
+  <p>Overhead thinness <b>0.035</b></p>
+  <p>Gap fill 80.52 (+5.09%, in +1% to +6%, formed 2026-11-13)</p>
+  <p>5m VWAP 76.59 · <b>above</b> · pin bars <b>3</b></p>
+  
+</article>
+<article class="card">
+  <div class="muted">#4 · structural fit</div>
+  <div class="score">89<span class="muted" style="font-size:0.8rem;font-weight:500"> / 100</span></div>
+  <h3><a class="sym" href="https://www.tradingview.com/chart/hOdlnOga/?symbol=GOOGL" target="_blank" rel="noopener">GOOGL</a></h3>
+  <p class="muted">L1 GEX 25 · L2 VP 21 · L3 Res/Gap 18 · L4 VWAP/Pins 25</p>
+  <p>Spot <b>292.99</b></p>
+  <p>GEX anchor <b>292.50</b> · magnet <b>300.00</b> · overhead +GEX nodes <b>6</b></p>
+  <p>POC 289.57 · distance <b>+1.18%</b> · coiled ≤1.5%</p>
+  <p>Resistance <b>292.70</b> · 8 touches</p>
+  <p>Overhead thinness <b>0.326</b></p>
+  <p>Gap fill 322.66 (+10.13%, outside +1% to +6%, formed 2026-10-29)</p>
+  <p>5m VWAP 292.46 · <b>above</b> · pin bars <b>2</b></p>
+  
+</article>
+<article class="card">
+  <div class="muted">#5 · structural fit</div>
+  <div class="score">84<span class="muted" style="font-size:0.8rem;font-weight:500"> / 100</span></div>
+  <h3><a class="sym" href="https://www.tradingview.com/chart/hOdlnOga/?symbol=NFLX" target="_blank" rel="noopener">NFLX</a></h3>
+  <p class="muted">L1 GEX 25 · L2 VP 9 · L3 Res/Gap 25 · L4 VWAP/Pins 25</p>
+  <p>Spot <b>65.62</b></p>
+  <p>GEX anchor <b>65.00</b> · magnet <b>66.00</b> · overhead +GEX nodes <b>3</b></p>
+  <p>POC 59.60 · distance <b>+10.11%</b></p>
+  <p>Resistance <b>65.71</b> · 3 touches</p>
+  <p>Overhead thinness <b>0.304</b></p>
+  <p>Gap fill 68.20 (+3.93%, in +1% to +6%, formed 2026-10-21)</p>
+  <p>5m VWAP 65.43 · <b>above</b> · pin bars <b>2</b></p>
+  
+</article>
+    </div>
+
+    <details class="health">
+      <summary>Dec 23 NVDA sanity check</summary>
+      <p>Sanity check of free Volume Profile, resistance, gap, and 5m VWAP/pin-bar logic before the Dec 23, 2026 breakout.</p>
+<p>Layers 2–4 scored <b>71/75</b> at both 12:15 PM ET and 12:20 PM ET on Dec 23, 2026, using only bars completed by each cutoff (no lookahead). Historical intraday option chains are not available in free yfinance. Layer 1 is not backtested for Dec 23. The live GEX block below is the current chain snapshot, not the Dec 23 map.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Cutoff</th><th>Lookahead</th><th>Spot</th><th>8-session POC</th><th>Resistance</th><th>Thinness</th><th>Gap fill</th><th>5m VWAP</th><th>Pin bars</th><th>Layers 2–4</th></tr></thead>
+<tbody><tr><td>as of 12:15 PM ET</td><td>No</td><td>135.94</td><td>137.63 (-1.23%)</td><td>136.56 · 4 touches</td><td>0.261</td><td>140.19 (+3.13%, formed 2026-12-22)</td><td>135.25 · above</td><td>2</td><td>L2 21 · L3 25 · L4 25 · <b>71/75</b></td></tr><tr><td>as of 12:20 PM ET</td><td>No</td><td>135.88</td><td>137.63 (-1.27%)</td><td>136.56 · 4 touches</td><td>0.261</td><td>140.19 (+3.17%, formed 2026-12-22)</td><td>135.25 · above</td><td>3</td><td>L2 21 · L3 25 · L4 25 · <b>71/75</b></td></tr></tbody>
+</table></div>
+<p class="muted">Structural criteria fit only, not trade desirability.</p>
+    </details>
+
+    <h2>All symbols</h2>
+    <div class="filters" id="filters">
+      <span class="lbl">VWAP</span>
+      <button class="pill on" data-group="vwap" data-value="all">All</button>
+      <button class="pill" data-group="vwap" data-value="above">Above VWAP</button>
+      <button class="pill" data-group="vwap" data-value="approaching">Approaching</button>
+      <span class="lbl">POC coil</span>
+      <button class="pill on" data-group="coil" data-value="all">All</button>
+      <button class="pill" data-group="coil" data-value="coiled">Coiled ≤1.5%</button>
+      <span class="lbl">Gap window</span>
+      <button class="pill on" data-group="gap" data-value="all">All</button>
+      <button class="pill" data-group="gap" data-value="window">+1% to +6%</button>
+      <span class="lbl">Min fit</span>
+      <input id="minfit" type="number" min="0" max="100" step="1" value="0"/>
+      <input id="q" type="search" placeholder="Search ticker" aria-label="Search ticker"/>
+    </div>
+    <p class="muted" id="shown"></p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th data-key="symbol">Ticker</th>
+            <th data-key="fit">Fit score</th>
+            <th data-key="spot">Spot</th>
+            <th data-key="anchor">GEX anchor / magnet / +nodes</th>
+            <th data-key="poc_dist">POC &amp; distance</th>
+            <th data-key="resistance">Resistance &amp; touches</th>
+            <th data-key="thinness">Thinness</th>
+            <th data-key="gap_dist">Nearest overhead gap fill</th>
+            <th data-key="vwap_state">5m VWAP &amp; pin bars</th>
+            <th data-key="expirations">Expirations used</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </div>
+</main>
+<footer>GEX + VP prototype · structural criteria fit only · times in Eastern Time · TradingView links open layout hOdlnOga</footer>
+<script>
+const ROWS = [{"symbol": "SPY", "ok": true, "fit": 68, "l1": 25, "l2": 19, "l3": 12, "l4": 12, "spot": 739.299, "anchor": 740.0, "anchor_dist": 0.095, "magnet": 745.0, "magnet_dist": 0.771, "nodes": 33, "poc": 726.9996, "poc_dist": 1.692, "coiled": false, "resistance": 740.37, "touches": 5, "res_dist": 0.145, "thinness": 0.1816, "gap_fill": null, "gap_dist": null, "gap_formed": null, "gap_in_window": false, "vwap": 739.2354, "vwap_state": "above", "vwap_dist": 0.009, "pins": 0, "last_bar": "2026-12-24 12:50", "expirations": ["2026-12-28", "2026-12-29"], "zero_bid": 102, "zero_oi": 31, "wide": 156, "iv_fallback": 30, "incomplete_tail": true, "gex_ok": true}, {"symbol": "QQQ", "ok": true, "fit": 94, "l1": 25, "l2": 25, "l3": 25, "l4": 19, "spot": 680.77, "anchor": 670.0, "anchor_dist": -1.582, "magnet": 685.0, "magnet_dist": 0.621, "nodes": 15, "poc": 676.5018, "poc_dist": 0.631, "coiled": true, "resistance": 683.06, "touches": 5, "res_dist": 0.336, "thinness": 0.2037, "gap_fill": 711.62, "gap_dist": 4.532, "gap_formed": "2026-10-30", "gap_in_window": true, "vwap": 681.7066, "vwap_state": "approaching", "vwap_dist": -0.137, "pins": 2, "last_bar": "2026-12-24 13:00", "expirations": ["2026-12-28", "2026-12-29"], "zero_bid": 82, "zero_oi": 25, "wide": 133, "iv_fallback": 27, "incomplete_tail": false, "gex_ok": true}, {"symbol": "IWM", "ok": true, "fit": 83, "l1": 25, "l2": 21, "l3": 12, "l4": 25, "spot": 268.35, "anchor": 270.0, "anchor_dist": 0.615, "magnet": 270.0, "magnet_dist": 0.615, "nodes": 11, "poc": 266.9401, "poc_dist": 0.528, "coiled": true, "resistance": 267.54, "touches": 23, "res_dist": -0.302, "thinness": 0.3363, "gap_fill": null, "gap_dist": null, "gap_formed": null, "gap_in_window": false, "vwap": 268.2672, "vwap_state": "above", "vwap_dist": 0.031, "pins": 2, "last_bar": "2026-12-24 12:50", "expirations": ["2026-12-28", "2026-12-29"], "zero_bid": 60, "zero_oi": 6, "wide": 73, "iv_fallback": 5, "incomplete_tail": true, "gex_ok": true}, {"symbol": "NVDA", "ok": true, "fit": 76, "l1": 25, "l2": 13, "l3": 25, "l4": 13, "spot": 141.83, "anchor": 140.0, "anchor_dist": -1.29, "magnet": 145.0, "magnet_dist": 2.235, "nodes": 6, "poc": 137.626, "poc_dist": 3.055, "coiled": false, "resistance": 141.8, "touches": 4, "res_dist": -0.021, "thinness": 0.1025, "gap_fill": 146.1, "gap_dist": 3.011, "gap_formed": "2026-12-04", "gap_in_window": true, "vwap": 142.3932, "vwap_state": "below", "vwap_dist": -0.396, "pins": 3, "last_bar": "2026-12-24 13:00", "expirations": ["2026-12-28", "2026-12-30"], "zero_bid": 95, "zero_oi": 10, "wide": 118, "iv_fallback": 2, "incomplete_tail": false, "gex_ok": true}, {"symbol": "TSLA", "ok": true, "fit": 75, "l1": 25, "l2": 25, "l3": 25, "l4": 0, "spot": 393.37, "anchor": 397.5, "anchor_dist": 1.05, "magnet": 397.5, "magnet_dist": 1.05, "nodes": 7, "poc": 394.1199, "poc_dist": -0.19, "coiled": true, "resistance": 393.13, "touches": 17, "res_dist": -0.061, "thinness": 0.1691, "gap_fill": 408.35, "gap_dist": 3.808, "gap_formed": "2026-12-07", "gap_in_window": true, "vwap": 395.1418, "vwap_state": "below", "vwap_dist": -0.448, "pins": 0, "last_bar": "2026-12-24 13:00", "expirations": ["2026-12-28", "2026-12-30"], "zero_bid": 83, "zero_oi": 10, "wide": 104, "iv_fallback": 0, "incomplete_tail": false, "gex_ok": true}, {"symbol": "AAPL", "ok": true, "fit": 74, "l1": 25, "l2": 25, "l3": 12, "l4": 12, "spot": 345.74, "anchor": 350.0, "anchor_dist": 1.232, "magnet": 350.0, "magnet_dist": 1.232, "nodes": 7, "poc": 341.5554, "poc_dist": 1.225, "coiled": true, "resistance": 345.0777, "touches": 7, "res_dist": -0.192, "thinness": 0.1173, "gap_fill": null, "gap_dist": null, "gap_formed": null, "gap_in_window": false, "vwap": 344.5845, "vwap_state": "above", "vwap_dist": 0.335, "pins": 0, "last_bar": "2026-12-24 13:00", "expirations": ["2026-12-28", "2026-12-30"], "zero_bid": 45, "zero_oi": 6, "wide": 55, "iv_fallback": 3, "incomplete_tail": false, "gex_ok": true}, {"symbol": "MSFT", "ok": true, "fit": 82, "l1": 25, "l2": 13, "l3": 25, "l4": 19, "spot": 466.81, "anchor": 475.0, "anchor_dist": 1.754, "magnet": 475.0, "magnet_dist": 1.754, "nodes": 7, "poc": 449.1777, "poc_dist": 3.925, "coiled": false, "resistance": 464.73, "touches": 10, "res_dist": -0.446, "thinness": 0.2141, "gap_fill": 485.79, "gap_dist": 4.066, "gap_formed": "2026-12-01", "gap_in_window": true, "vwap": 464.4136, "vwap_state": "above", "vwap_dist": 0.516, "pins": 1, "last_bar": "2026-12-24 13:00", "expirations": ["2026-12-28", "2026-12-30"], "zero_bid": 64, "zero_oi": 10, "wide": 77, "iv_fallback": 42, "incomplete_tail": false, "gex_ok": true}, {"symbol": "AMZN", "ok": true, "fit": 69, "l1": 25, "l2": 13, "l3": 12, "l4": 19, "spot": 274.31, "anchor": 275.0, "anchor_dist": 0.252, "magnet": 280.0, "magnet_dist": 2.074, "nodes": 5, "poc": 259.2358, "poc_dist": 5.815, "coiled": false, "resistance": 274.49, "touches": 4, "res_dist": 0.066, "thinness": 0.1336, "gap_fill": null, "gap_dist": null, "gap_formed": null, "gap_in_window": false, "vwap": 274.0751, "vwap_state": "above", "vwap_dist": 0.086, "pins": 1, "last_bar": "2026-12-24 13:00", "expirations": ["2026-12-28", "2026-12-30"], "zero_bid": 47, "zero_oi": 12, "wide": 56, "iv_fallback": 6, "incomplete_tail": false, "gex_ok": true}, {"symbol": "META", "ok": true, "fit": 81, "l1": 25, "l2": 25, "l3": 12, "l4": 19, "spot": 737.74, "anchor": 750.0, "anchor_dist": 1.662, "magnet": 750.0, "magnet_dist": 1.662, "nodes": 7, "poc": 732.0835, "poc_dist": 0.773, "coiled": true, "resistance": 739.99, "touches": 3, "res_dist": 0.305, "thinness": 0.0744, "gap_fill": null, "gap_dist": null, "gap_formed": null, "gap_in_window": false, "vwap": 738.0637, "vwap_state": "approaching", "vwap_dist": -0.044, "pins": 4, "last_bar": "2026-12-24 13:00", "expirations": ["2026-12-28", "2026-12-30"], "zero_bid": 64, "zero_oi": 22, "wide": 83, "iv_fallback": 0, "incomplete_tail": false, "gex_ok": true}, {"symbol": "GOOGL", "ok": true, "fit": 89, "l1": 25, "l2": 21, "l3": 18, "l4": 25, "spot": 292.99, "anchor": 292.5, "anchor_dist": -0.167, "magnet": 300.0, "magnet_dist": 2.393, "nodes": 6, "poc": 289.5708, "poc_dist": 1.181, "coiled": true, "resistance": 292.7, "touches": 8, "res_dist": -0.099, "thinness": 0.3264, "gap_fill": 322.66, "gap_dist": 10.127, "gap_formed": "2026-10-29", "gap_in_window": false, "vwap": 292.456, "vwap_state": "above", "vwap_dist": 0.183, "pins": 2, "last_bar": "2026-12-24 13:00", "expirations": ["2026-12-28", "2026-12-30"], "zero_bid": 51, "zero_oi": 5, "wide": 65, "iv_fallback": 0, "incomplete_tail": false, "gex_ok": true}, {"symbol": "AMD", "ok": true, "fit": 72, "l1": 25, "l2": 9, "l3": 25, "l4": 13, "spot": 481.12, "anchor": 490.0, "anchor_dist": 1.846, "magnet": 490.0, "magnet_dist": 1.846, "nodes": 8, "poc": 499.4692, "poc_dist": -3.674, "coiled": false, "resistance": 490.21, "touches": 7, "res_dist": 1.889, "thinness": 0.4932, "gap_fill": 494.18, "gap_dist": 2.714, "gap_formed": "2026-12-22", "gap_in_window": true, "vwap": 487.0032, "vwap_state": "below", "vwap_dist": -1.208, "pins": 2, "last_bar": "2026-12-24 13:00", "expirations": ["2026-12-28", "2026-12-30"], "zero_bid": 115, "zero_oi": 10, "wide": 156, "iv_fallback": 0, "incomplete_tail": false, "gex_ok": true}, {"symbol": "AVGO", "ok": true, "fit": 63, "l1": 25, "l2": 13, "l3": 12, "l4": 13, "spot": 398.35, "anchor": 390.0, "anchor_dist": -2.096, "magnet": 407.5, "magnet_dist": 2.297, "nodes": 7, "poc": 384.6446, "poc_dist": 3.563, "coiled": false, "resistance": 400.025, "touches": 10, "res_dist": 0.42, "thinness": 0.1619, "gap_fill": null, "gap_dist": null, "gap_formed": null, "gap_in_window": false, "vwap": 399.2029, "vwap_state": "approaching", "vwap_dist": -0.214, "pins": 1, "last_bar": "2026-12-24 13:00", "expirations": ["2026-12-28", "2026-12-30"], "zero_bid": 77, "zero_oi": 22, "wide": 89, "iv_fallback": 0, "incomplete_tail": false, "gex_ok": true}, {"symbol": "PLTR", "ok": true, "fit": 71, "l1": 25, "l2": 15, "l3": 12, "l4": 19, "spot": 208.14, "anchor": 205.0, "anchor_dist": -1.509, "magnet": 210.0, "magnet_dist": 0.894, "nodes": 4, "poc": 204.2702, "poc_dist": 1.894, "coiled": false, "resistance": 208.35, "touches": 18, "res_dist": 0.101, "thinness": 0.2977, "gap_fill": null, "gap_dist": null, "gap_formed": null, "gap_in_window": false, "vwap": 208.351, "vwap_state": "approaching", "vwap_dist": -0.101, "pins": 3, "last_bar": "2026-12-24 13:00", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 39, "zero_oi": 11, "wide": 52, "iv_fallback": 0, "incomplete_tail": false, "gex_ok": true}, {"symbol": "MU", "ok": true, "fit": 70, "l1": 25, "l2": 17, "l3": 15, "l4": 13, "spot": 760.88, "anchor": 750.0, "anchor_dist": -1.43, "magnet": 775.0, "magnet_dist": 1.856, "nodes": 6, "poc": 770.423, "poc_dist": -1.239, "coiled": true, "resistance": 760.2753, "touches": 2, "res_dist": -0.079, "thinness": 0.532, "gap_fill": 927.24, "gap_dist": 21.864, "gap_formed": "2026-10-30", "gap_in_window": false, "vwap": 771.4102, "vwap_state": "below", "vwap_dist": -1.365, "pins": 2, "last_bar": "2026-12-24 13:00", "expirations": ["2026-12-28", "2026-12-30"], "zero_bid": 122, "zero_oi": 9, "wide": 226, "iv_fallback": 8, "incomplete_tail": false, "gex_ok": true}, {"symbol": "NFLX", "ok": true, "fit": 84, "l1": 25, "l2": 9, "l3": 25, "l4": 25, "spot": 65.62, "anchor": 65.0, "anchor_dist": -0.945, "magnet": 66.0, "magnet_dist": 0.579, "nodes": 3, "poc": 59.5967, "poc_dist": 10.107, "coiled": false, "resistance": 65.71, "touches": 3, "res_dist": 0.137, "thinness": 0.3036, "gap_fill": 68.2, "gap_dist": 3.932, "gap_formed": "2026-10-21", "gap_in_window": true, "vwap": 65.4307, "vwap_state": "above", "vwap_dist": 0.289, "pins": 2, "last_bar": "2026-12-24 13:00", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 40, "zero_oi": 9, "wide": 48, "iv_fallback": 0, "incomplete_tail": false, "gex_ok": true}, {"symbol": "COIN", "ok": true, "fit": 68, "l1": 25, "l2": 13, "l3": 18, "l4": 12, "spot": 101.67, "anchor": 100.0, "anchor_dist": -1.643, "magnet": 104.0, "magnet_dist": 2.292, "nodes": 4, "poc": 92.6127, "poc_dist": 9.78, "coiled": false, "resistance": 102.5849, "touches": 4, "res_dist": 0.9, "thinness": 0.0663, "gap_fill": 125.38, "gap_dist": 23.321, "gap_formed": "2026-11-16", "gap_in_window": false, "vwap": 101.487, "vwap_state": "above", "vwap_dist": 0.18, "pins": 0, "last_bar": "2026-12-24 13:00", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 40, "zero_oi": 26, "wide": 65, "iv_fallback": 0, "incomplete_tail": false, "gex_ok": true}, {"symbol": "MSTR", "ok": true, "fit": 81, "l1": 25, "l2": 13, "l3": 18, "l4": 25, "spot": 65.76, "anchor": 65.0, "anchor_dist": -1.156, "magnet": 67.0, "magnet_dist": 1.886, "nodes": 4, "poc": 58.6614, "poc_dist": 12.101, "coiled": false, "resistance": 66.2199, "touches": 3, "res_dist": 0.699, "thinness": 0.2063, "gap_fill": 82.76, "gap_dist": 25.852, "gap_formed": "2026-12-03", "gap_in_window": false, "vwap": 65.1101, "vwap_state": "above", "vwap_dist": 0.998, "pins": 2, "last_bar": "2026-12-24 13:00", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 46, "zero_oi": 22, "wide": 73, "iv_fallback": 1, "incomplete_tail": false, "gex_ok": true}, {"symbol": "SMCI", "ok": true, "fit": 66, "l1": 21, "l2": 13, "l3": 25, "l4": 7, "spot": 27.68, "anchor": 28.0, "anchor_dist": 1.156, "magnet": 28.0, "magnet_dist": 1.156, "nodes": 2, "poc": 25.9637, "poc_dist": 6.61, "coiled": false, "resistance": 28.09, "touches": 4, "res_dist": 1.481, "thinness": 0.1817, "gap_fill": 29.12, "gap_dist": 5.202, "gap_formed": "2026-11-12", "gap_in_window": true, "vwap": 27.873, "vwap_state": "below", "vwap_dist": -0.692, "pins": 1, "last_bar": "2026-12-24 13:00", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 30, "zero_oi": 4, "wide": 41, "iv_fallback": 0, "incomplete_tail": false, "gex_ok": true}, {"symbol": "ARM", "ok": true, "fit": 70, "l1": 21, "l2": 5, "l3": 25, "l4": 19, "spot": 184.76, "anchor": 180.0, "anchor_dist": -2.576, "magnet": 190.0, "magnet_dist": 2.836, "nodes": 2, "poc": 189.9913, "poc_dist": -2.753, "coiled": false, "resistance": 184.75, "touches": 5, "res_dist": -0.005, "thinness": 0.6411, "gap_fill": 191.79, "gap_dist": 3.805, "gap_formed": "2026-12-22", "gap_in_window": true, "vwap": 185.2195, "vwap_state": "approaching", "vwap_dist": -0.248, "pins": 4, "last_bar": "2026-12-24 13:00", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 53, "zero_oi": 16, "wide": 65, "iv_fallback": 0, "incomplete_tail": false, "gex_ok": true}, {"symbol": "ORCL", "ok": true, "fit": 71, "l1": 25, "l2": 9, "l3": 18, "l4": 19, "spot": 119.9, "anchor": 120.0, "anchor_dist": 0.083, "magnet": 125.0, "magnet_dist": 4.254, "nodes": 5, "poc": 109.1178, "poc_dist": 9.881, "coiled": false, "resistance": 120.27, "touches": 14, "res_dist": 0.309, "thinness": 0.3532, "gap_fill": 136.59, "gap_dist": 13.92, "gap_formed": "2026-10-30", "gap_in_window": false, "vwap": 119.9322, "vwap_state": "approaching", "vwap_dist": -0.027, "pins": 2, "last_bar": "2026-12-24 12:50", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 42, "zero_oi": 9, "wide": 65, "iv_fallback": 0, "incomplete_tail": true, "gex_ok": true}, {"symbol": "CRM", "ok": true, "fit": 72, "l1": 21, "l2": 21, "l3": 18, "l4": 12, "spot": 156.42, "anchor": 150.0, "anchor_dist": -4.104, "magnet": 162.5, "magnet_dist": 3.887, "nodes": 3, "poc": 157.483, "poc_dist": -0.675, "coiled": true, "resistance": 157.905, "touches": 20, "res_dist": 0.949, "thinness": 0.3389, "gap_fill": 191.0, "gap_dist": 22.107, "gap_formed": "2026-12-03", "gap_in_window": false, "vwap": 155.9418, "vwap_state": "above", "vwap_dist": 0.307, "pins": 0, "last_bar": "2026-12-24 12:50", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 63, "zero_oi": 25, "wide": 75, "iv_fallback": 0, "incomplete_tail": true, "gex_ok": true}, {"symbol": "CRWD", "ok": true, "fit": 81, "l1": 25, "l2": 25, "l3": 12, "l4": 19, "spot": 259.63, "anchor": 260.0, "anchor_dist": 0.143, "magnet": 270.0, "magnet_dist": 3.994, "nodes": 5, "poc": 256.0917, "poc_dist": 1.382, "coiled": true, "resistance": 260.2007, "touches": 4, "res_dist": 0.22, "thinness": 0.2039, "gap_fill": null, "gap_dist": null, "gap_formed": null, "gap_in_window": false, "vwap": 260.1695, "vwap_state": "approaching", "vwap_dist": -0.207, "pins": 2, "last_bar": "2026-12-24 13:00", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 68, "zero_oi": 14, "wide": 91, "iv_fallback": 0, "incomplete_tail": false, "gex_ok": true}, {"symbol": "PANW", "ok": true, "fit": 75, "l1": 25, "l2": 19, "l3": 12, "l4": 19, "spot": 500.94, "anchor": 500.0, "anchor_dist": -0.188, "magnet": 520.0, "magnet_dist": 3.805, "nodes": 6, "poc": 492.5067, "poc_dist": 1.712, "coiled": false, "resistance": 501.66, "touches": 5, "res_dist": 0.144, "thinness": 0.1368, "gap_fill": null, "gap_dist": null, "gap_formed": null, "gap_in_window": false, "vwap": 502.1416, "vwap_state": "approaching", "vwap_dist": -0.239, "pins": 2, "last_bar": "2026-12-24 13:00", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 159, "zero_oi": 36, "wide": 208, "iv_fallback": 2, "incomplete_tail": false, "gex_ok": true}, {"symbol": "UNH", "ok": true, "fit": 74, "l1": 25, "l2": 25, "l3": 18, "l4": 6, "spot": 350.37, "anchor": 355.0, "anchor_dist": 1.321, "magnet": 355.0, "magnet_dist": 1.321, "nodes": 5, "poc": 347.1767, "poc_dist": 0.92, "coiled": true, "resistance": 350.9425, "touches": 8, "res_dist": 0.163, "thinness": 0.1202, "gap_fill": 409.03, "gap_dist": 16.742, "gap_formed": "2026-11-17", "gap_in_window": false, "vwap": 351.0931, "vwap_state": "approaching", "vwap_dist": -0.206, "pins": 0, "last_bar": "2026-12-24 12:50", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 61, "zero_oi": 31, "wide": 81, "iv_fallback": 0, "incomplete_tail": true, "gex_ok": true}, {"symbol": "LLY", "ok": true, "fit": 75, "l1": 25, "l2": 19, "l3": 12, "l4": 19, "spot": 1347.0601, "anchor": 1380.0, "anchor_dist": 2.445, "magnet": 1410.0, "magnet_dist": 4.672, "nodes": 6, "poc": 1322.465, "poc_dist": 1.86, "coiled": false, "resistance": 1346.5, "touches": 7, "res_dist": -0.042, "thinness": 0.1226, "gap_fill": null, "gap_dist": null, "gap_formed": null, "gap_in_window": false, "vwap": 1343.7175, "vwap_state": "above", "vwap_dist": 0.249, "pins": 1, "last_bar": "2026-12-24 12:50", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 195, "zero_oi": 36, "wide": 231, "iv_fallback": 0, "incomplete_tail": true, "gex_ok": true}, {"symbol": "JPM", "ok": true, "fit": 75, "l1": 25, "l2": 13, "l3": 25, "l4": 12, "spot": 311.7, "anchor": 320.0, "anchor_dist": 2.663, "magnet": 320.0, "magnet_dist": 2.663, "nodes": 4, "poc": 291.5653, "poc_dist": 6.906, "coiled": false, "resistance": 311.98, "touches": 4, "res_dist": 0.09, "thinness": 0.1983, "gap_fill": 324.72, "gap_dist": 4.177, "gap_formed": "2026-12-03", "gap_in_window": true, "vwap": 311.4124, "vwap_state": "above", "vwap_dist": 0.092, "pins": 0, "last_bar": "2026-12-24 12:50", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 55, "zero_oi": 6, "wide": 68, "iv_fallback": 0, "incomplete_tail": true, "gex_ok": true}, {"symbol": "GS", "ok": true, "fit": 64, "l1": 25, "l2": 21, "l3": 12, "l4": 6, "spot": 819.89, "anchor": 840.0, "anchor_dist": 2.453, "magnet": 840.0, "magnet_dist": 2.453, "nodes": 8, "poc": 820.3817, "poc_dist": -0.06, "coiled": true, "resistance": 820.0854, "touches": 22, "res_dist": 0.024, "thinness": 0.3331, "gap_fill": null, "gap_dist": null, "gap_formed": null, "gap_in_window": false, "vwap": 820.0127, "vwap_state": "approaching", "vwap_dist": -0.015, "pins": 0, "last_bar": "2026-12-24 12:50", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 143, "zero_oi": 57, "wide": 180, "iv_fallback": 0, "incomplete_tail": true, "gex_ok": true}, {"symbol": "BAC", "ok": true, "fit": 94, "l1": 25, "l2": 25, "l3": 25, "l4": 19, "spot": 47.405, "anchor": 47.0, "anchor_dist": -0.854, "magnet": 48.0, "magnet_dist": 1.255, "nodes": 4, "poc": 46.8333, "poc_dist": 1.221, "coiled": true, "resistance": 47.49, "touches": 3, "res_dist": 0.179, "thinness": 0.1049, "gap_fill": 48.5, "gap_dist": 2.31, "gap_formed": "2026-12-03", "gap_in_window": true, "vwap": 47.2714, "vwap_state": "above", "vwap_dist": 0.283, "pins": 1, "last_bar": "2026-12-24 12:50", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 39, "zero_oi": 20, "wide": 44, "iv_fallback": 0, "incomplete_tail": true, "gex_ok": true}, {"symbol": "XOM", "ok": true, "fit": 71, "l1": 21, "l2": 13, "l3": 18, "l4": 19, "spot": 160.04, "anchor": 165.0, "anchor_dist": 3.099, "magnet": 165.0, "magnet_dist": 3.099, "nodes": 3, "poc": 146.812, "poc_dist": 9.01, "coiled": false, "resistance": 160.16, "touches": 4, "res_dist": 0.075, "thinness": 0.12, "gap_fill": 177.2, "gap_dist": 10.722, "gap_formed": "2026-11-04", "gap_in_window": false, "vwap": 159.768, "vwap_state": "above", "vwap_dist": 0.17, "pins": 1, "last_bar": "2026-12-24 12:50", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 40, "zero_oi": 17, "wide": 45, "iv_fallback": 0, "incomplete_tail": true, "gex_ok": true}, {"symbol": "CVX", "ok": true, "fit": 77, "l1": 25, "l2": 25, "l3": 15, "l4": 12, "spot": 209.91, "anchor": 215.0, "anchor_dist": 2.425, "magnet": 215.0, "magnet_dist": 2.425, "nodes": 3, "poc": 208.288, "poc_dist": 0.779, "coiled": true, "resistance": 210.21, "touches": 2, "res_dist": 0.143, "thinness": 0.1602, "gap_fill": 224.46, "gap_dist": 6.932, "gap_formed": "2026-11-04", "gap_in_window": false, "vwap": 209.6942, "vwap_state": "above", "vwap_dist": 0.103, "pins": 0, "last_bar": "2026-12-24 12:50", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 27, "zero_oi": 9, "wide": 32, "iv_fallback": 0, "incomplete_tail": true, "gex_ok": true}, {"symbol": "GEV", "ok": true, "fit": 71, "l1": 21, "l2": 25, "l3": 18, "l4": 7, "spot": 815.51, "anchor": 790.0, "anchor_dist": -3.128, "magnet": 840.0, "magnet_dist": 3.003, "nodes": 6, "poc": 818.6823, "poc_dist": -0.387, "coiled": true, "resistance": 820.9999, "touches": 15, "res_dist": 0.673, "thinness": 0.1493, "gap_fill": 881.9, "gap_dist": 8.141, "gap_formed": "2026-11-04", "gap_in_window": false, "vwap": 818.4382, "vwap_state": "below", "vwap_dist": -0.358, "pins": 1, "last_bar": "2026-12-24 12:50", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 127, "zero_oi": 44, "wide": 159, "iv_fallback": 0, "incomplete_tail": true, "gex_ok": true}, {"symbol": "VST", "ok": true, "fit": 74, "l1": 25, "l2": 25, "l3": 12, "l4": 12, "spot": 148.88, "anchor": 150.0, "anchor_dist": 0.752, "magnet": 150.0, "magnet_dist": 0.752, "nodes": 3, "poc": 148.7906, "poc_dist": 0.06, "coiled": true, "resistance": 149.35, "touches": 20, "res_dist": 0.316, "thinness": 0.1952, "gap_fill": null, "gap_dist": null, "gap_formed": null, "gap_in_window": false, "vwap": 148.8571, "vwap_state": "above", "vwap_dist": 0.015, "pins": 0, "last_bar": "2026-12-24 12:50", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 58, "zero_oi": 4, "wide": 79, "iv_fallback": 0, "incomplete_tail": true, "gex_ok": true}, {"symbol": "CEG", "ok": true, "fit": 63, "l1": 21, "l2": 17, "l3": 12, "l4": 13, "spot": 280.57, "anchor": 270.0, "anchor_dist": -3.767, "magnet": 290.0, "magnet_dist": 3.361, "nodes": 4, "poc": 280.9361, "poc_dist": -0.13, "coiled": true, "resistance": 282.15, "touches": 23, "res_dist": 0.563, "thinness": 0.5524, "gap_fill": null, "gap_dist": null, "gap_formed": null, "gap_in_window": false, "vwap": 280.8878, "vwap_state": "approaching", "vwap_dist": -0.113, "pins": 1, "last_bar": "2026-12-24 13:00", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 41, "zero_oi": 8, "wide": 58, "iv_fallback": 0, "incomplete_tail": false, "gex_ok": true}, {"symbol": "BA", "ok": true, "fit": 64, "l1": 14, "l2": 13, "l3": 25, "l4": 12, "spot": 161.86, "anchor": 165.0, "anchor_dist": 1.94, "magnet": 165.0, "magnet_dist": 1.94, "nodes": 1, "poc": 152.2551, "poc_dist": 6.308, "coiled": false, "resistance": 162.18, "touches": 3, "res_dist": 0.198, "thinness": 0.0591, "gap_fill": 169.2, "gap_dist": 4.535, "gap_formed": "2026-12-07", "gap_in_window": true, "vwap": 161.6319, "vwap_state": "above", "vwap_dist": 0.141, "pins": 0, "last_bar": "2026-12-24 12:50", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 55, "zero_oi": 15, "wide": 63, "iv_fallback": 0, "incomplete_tail": true, "gex_ok": true}, {"symbol": "LMT", "ok": true, "fit": 82, "l1": 25, "l2": 13, "l3": 25, "l4": 19, "spot": 624.91, "anchor": 610.0, "anchor_dist": -2.386, "magnet": 640.0, "magnet_dist": 2.415, "nodes": 6, "poc": 598.9875, "poc_dist": 4.328, "coiled": false, "resistance": 622.444, "touches": 13, "res_dist": -0.395, "thinness": 0.2204, "gap_fill": 634.21, "gap_dist": 1.488, "gap_formed": "2026-11-04", "gap_in_window": true, "vwap": 622.5639, "vwap_state": "above", "vwap_dist": 0.377, "pins": 1, "last_bar": "2026-12-24 12:50", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 60, "zero_oi": 6, "wide": 86, "iv_fallback": 0, "incomplete_tail": true, "gex_ok": true}, {"symbol": "HOOD", "ok": true, "fit": 90, "l1": 21, "l2": 19, "l3": 25, "l4": 25, "spot": 76.62, "anchor": 80.0, "anchor_dist": 4.411, "magnet": 80.0, "magnet_dist": 4.411, "nodes": 3, "poc": 75.4427, "poc_dist": 1.561, "coiled": false, "resistance": 76.805, "touches": 3, "res_dist": 0.241, "thinness": 0.0348, "gap_fill": 80.517, "gap_dist": 5.086, "gap_formed": "2026-11-13", "gap_in_window": true, "vwap": 76.5903, "vwap_state": "above", "vwap_dist": 0.039, "pins": 3, "last_bar": "2026-12-24 13:00", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 30, "zero_oi": 14, "wide": 47, "iv_fallback": 0, "incomplete_tail": false, "gex_ok": true}, {"symbol": "SOFI", "ok": true, "fit": 71, "l1": 21, "l2": 19, "l3": 18, "l4": 13, "spot": 13.36, "anchor": 13.5, "anchor_dist": 1.048, "magnet": 13.5, "magnet_dist": 1.048, "nodes": 2, "poc": 13.0762, "poc_dist": 2.171, "coiled": false, "resistance": 13.43, "touches": 10, "res_dist": 0.524, "thinness": 0.1139, "gap_fill": 16.25, "gap_dist": 21.632, "gap_formed": "2026-11-12", "gap_in_window": false, "vwap": 13.3912, "vwap_state": "approaching", "vwap_dist": -0.233, "pins": 1, "last_bar": "2026-12-24 13:00", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 39, "zero_oi": 20, "wide": 42, "iv_fallback": 1, "incomplete_tail": false, "gex_ok": true}, {"symbol": "RKLB", "ok": true, "fit": 63, "l1": 21, "l2": 17, "l3": 18, "l4": 7, "spot": 56.45, "anchor": 57.0, "anchor_dist": 0.974, "magnet": 57.0, "magnet_dist": 0.974, "nodes": 2, "poc": 56.8683, "poc_dist": -0.736, "coiled": true, "resistance": 56.7175, "touches": 10, "res_dist": 0.474, "thinness": 0.5216, "gap_fill": 73.66, "gap_dist": 30.487, "gap_formed": "2026-10-07", "gap_in_window": false, "vwap": 56.7421, "vwap_state": "below", "vwap_dist": -0.515, "pins": 1, "last_bar": "2026-12-24 13:00", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 31, "zero_oi": 5, "wide": 51, "iv_fallback": 0, "incomplete_tail": false, "gex_ok": true}, {"symbol": "IONQ", "ok": true, "fit": 46, "l1": 10, "l2": 5, "l3": 18, "l4": 13, "spot": 31.0936, "anchor": 30.0, "anchor_dist": -3.517, "magnet": 32.0, "magnet_dist": 2.915, "nodes": 1, "poc": 29.8817, "poc_dist": 4.056, "coiled": false, "resistance": 31.13, "touches": 6, "res_dist": 0.117, "thinness": 0.6063, "gap_fill": 36.03, "gap_dist": 15.876, "gap_formed": "2026-12-22", "gap_in_window": false, "vwap": 31.2221, "vwap_state": "below", "vwap_dist": -0.412, "pins": 3, "last_bar": "2026-12-24 12:50", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 44, "zero_oi": 8, "wide": 61, "iv_fallback": 0, "incomplete_tail": true, "gex_ok": true}, {"symbol": "CRWV", "ok": true, "fit": 64, "l1": 17, "l2": 13, "l3": 15, "l4": 19, "spot": 57.11, "anchor": 55.0, "anchor_dist": -3.695, "magnet": 58.0, "magnet_dist": 1.558, "nodes": 2, "poc": 51.4397, "poc_dist": 11.023, "coiled": false, "resistance": 57.225, "touches": 2, "res_dist": 0.201, "thinness": 0.2433, "gap_fill": 76.11, "gap_dist": 33.269, "gap_formed": "2026-10-14", "gap_in_window": false, "vwap": 57.1255, "vwap_state": "approaching", "vwap_dist": -0.027, "pins": 4, "last_bar": "2026-12-24 13:00", "expirations": ["2026-12-31", "2027-01-08"], "zero_bid": 44, "zero_oi": 11, "wide": 70, "iv_fallback": 0, "incomplete_tail": false, "gex_ok": true}];
+const TV = "https://www.tradingview.com/chart/hOdlnOga/?symbol=";
+const state = { vwap: "all", coil: "all", gap: "all", minfit: 0, q: "", sort: "fit", dir: -1 };
+function esc(v) {
+  return String(v ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+function n(v, d=2) {
+  if (v === null || v === undefined || v === "") return "n/a";
+  const x = Number(v);
+  if (!Number.isFinite(x)) return "n/a";
+  return x.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+}
+function p(v, d=2) {
+  if (v === null || v === undefined || v === "") return "n/a";
+  const x = Number(v);
+  if (!Number.isFinite(x)) return "n/a";
+  return (x > 0 ? "+" : "") + x.toFixed(d) + "%";
+}
+function filtered() {
+  const q = state.q.trim().toUpperCase();
+  return ROWS.filter((r) => {
+    if (state.vwap !== "all" && r.vwap_state !== state.vwap) return false;
+    if (state.coil === "coiled" && !r.coiled) return false;
+    if (state.gap === "window" && !r.gap_in_window) return false;
+    if ((r.fit ?? -1) < state.minfit) return false;
+    if (q && !(r.symbol || "").toUpperCase().includes(q)) return false;
+    return true;
+  });
+}
+function sortVal(r, k) {
+  if (k === "expirations") return (r.expirations || []).join(",");
+  if (k === "anchor") return r.anchor;
+  const v = r[k];
+  return v === null || v === undefined ? null : v;
+}
+function renderRows() {
+  const rows = filtered().slice().sort((a, b) => {
+    const av = sortVal(a, state.sort);
+    const bv = sortVal(b, state.sort);
+    if (av === null && bv === null) return (a.symbol || "").localeCompare(b.symbol || "");
+    if (av === null) return 1;
+    if (bv === null) return -1;
+    if (typeof av === "string" || typeof bv === "string") {
+      const c = String(av).localeCompare(String(bv));
+      return c ? c * state.dir : (a.symbol || "").localeCompare(b.symbol || "");
+    }
+    if (av === bv) return (a.symbol || "").localeCompare(b.symbol || "");
+    return (av - bv) * state.dir;
+  });
+  document.getElementById("rows").innerHTML = rows.map((r) => {
+    const gap = r.gap_fill === null || r.gap_fill === undefined
+      ? "n/a"
+      : n(r.gap_fill) + " (" + p(r.gap_dist) + (r.gap_formed ? ", " + esc(r.gap_formed) : "") + (r.gap_in_window ? ", in +1% to +6%" : "") + ")";
+    const st = r.vwap_state || "n/a";
+    const tail = r.incomplete_tail ? '<div class="muted">incomplete 5m tail, last bar ' + esc(r.last_bar) + ' ET</div>' : "";
+    return "<tr>" +
+      '<td><a class="sym" href="' + TV + encodeURIComponent(r.symbol) + '" target="_blank" rel="noopener">' + esc(r.symbol) + "</a>" + tail + "</td>" +
+      "<td><b>" + esc(r.fit) + "</b><div class=\"muted\">L1 " + esc(r.l1) + " · L2 " + esc(r.l2) + " · L3 " + esc(r.l3) + " · L4 " + esc(r.l4) + "</div></td>" +
+      "<td>" + n(r.spot) + "</td>" +
+      "<td>" + n(r.anchor) + " / " + n(r.magnet) + " / " + esc(r.nodes ?? "n/a") + "</td>" +
+      "<td>" + n(r.poc) + " (" + p(r.poc_dist) + ")" + (r.coiled ? '<div class="muted">coiled ≤1.5%</div>' : "") + "</td>" +
+      "<td>" + n(r.resistance) + " · " + esc(r.touches ?? "n/a") + " touches</td>" +
+      "<td>" + n(r.thinness, 3) + "</td>" +
+      "<td>" + gap + "</td>" +
+      '<td><span class="badge ' + esc(st) + '">' + esc(st) + "</span> " + n(r.vwap) + " · " + esc(r.pins ?? "n/a") + " pins</td>" +
+      "<td>" + esc((r.expirations || []).join(", ") || "n/a") + "</td>" +
+      "</tr>";
+  }).join("") || '<tr><td colspan="10" class="muted">No symbols match these filters.</td></tr>';
+  document.getElementById("shown").textContent = rows.length + " of " + ROWS.length + " symbols shown. Fit scores measure structural criteria fit only, not trade desirability.";
+}
+document.getElementById("filters").addEventListener("click", (ev) => {
+  const b = ev.target.closest("button.pill");
+  if (!b) return;
+  state[b.dataset.group] = b.dataset.value;
+  document.querySelectorAll('button.pill[data-group="' + b.dataset.group + '"]').forEach((x) => x.classList.toggle("on", x === b));
+  renderRows();
+});
+document.getElementById("q").addEventListener("input", (ev) => { state.q = ev.target.value; renderRows(); });
+document.getElementById("minfit").addEventListener("input", (ev) => {
+  const v = Number(ev.target.value);
+  state.minfit = Number.isFinite(v) ? v : 0;
+  renderRows();
+});
+document.querySelector("thead").addEventListener("click", (ev) => {
+  const th = ev.target.closest("th[data-key]");
+  if (!th) return;
+  const k = th.dataset.key;
+  if (state.sort === k) state.dir *= -1;
+  else { state.sort = k; state.dir = (k === "symbol" || k === "vwap_state" || k === "expirations") ? 1 : -1; }
+  renderRows();
+});
+renderRows();
+</script>
+</body>
+</html>
