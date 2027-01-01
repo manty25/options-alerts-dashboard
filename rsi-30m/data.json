@@ -18,10 +18,10 @@
     "short_sector": 4,
     "short_spy": 0
   },
-  "generated_at_et": "2027-01-01 12:41:43 ET",
-  "generated_at_iso": "2027-01-01T12:41:43.897408-05:00",
+  "generated_at_et": "2027-01-01 13:08:31 ET",
+  "generated_at_iso": "2027-01-01T13:08:31.197003-05:00",
   "latest_bar_et": "2026-12-31 15:30 ET",
-  "runtime_sec": 16.0,
+  "runtime_sec": 15.6,
   "criteria": {
     "timeframe": "30m",
     "rsi_period": 14,
